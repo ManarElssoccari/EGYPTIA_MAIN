@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Bookings – EGYPTia</title>
+    <meta name="description" content="View and manage all your EGYPTia tour bookings in one place." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="payment.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        /* ── Page wrapper ──────────────────────────────── */
+        .bookings-main {
+            padding-top: 110px;
+            padding-bottom: 70px;
+            min-height: calc(100vh - 320px);
+            background: #f0eeea;
+        }
+
+        .bookings-container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ── Page header ───────────────────────────────── */
+        .bookings-page-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .bookings-page-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #1a202c;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bookings-page-title i {
+            color: #bfa15f;
+        }
+
+        .bookings-page-subtitle {
+            font-size: 0.88rem;
+            color: #888;
+            margin: 4px 0 0 0;
+        }
+
+        .bookings-new-panel {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            padding: 20px 22px;
+            margin-bottom: 28px;
+        }
+        .bookings-new-panel h2 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #1a202c;
+            margin: 0 0 6px 0;
+        }
+        .bookings-new-panel p {
+            font-size: 0.9rem;
+            color: #666;
+            margin: 0 0 14px 0;
+        }
+        .bookings-new-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+        .bookings-new-row label {
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: #4a5568;
+        }
+        .bookings-new-select {
+            flex: 1 1 220px;
+            min-width: 200px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .btn-new-booking {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 10px 22px;
+            background: #746765;
+            color: #fff;
+            border-radius: 7px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .btn-new-booking:hover {
+            background: #bfa15f;
+        }
+
+        /* ── Loading / error ───────────────────────────── */
+        .bookings-loading {
+            text-align: center;
+            padding: 60px 20px;
+            color: #888;
+            font-size: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .bookings-loading i {
+            font-size: 2rem;
+            color: #bfa15f;
+        }
+
+        /* ── Empty state ───────────────────────────────── */
+        .bookings-empty {
+            text-align: center;
+            padding: 80px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            color: #777;
+        }
+
+        .bookings-empty-icon {
+            font-size: 3.5rem;
+            color: #bfa15f;
+            opacity: 0.55;
+        }
+
+        .bookings-empty h3 {
+            margin: 0;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1a202c;
+        }
+
+        .bookings-empty p {
+            margin: 0;
+            font-size: 0.92rem;
+        }
+
+        .btn-explore {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            background: #746765;
+            color: #fff;
+            border-radius: 7px;
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 700;
+            margin-top: 4px;
+            transition: background 0.2s;
+        }
+
+        .btn-explore:hover {
+            background: #bfa15f;
+        }
+
+        /* ── Cards list ────────────────────────────────── */
+        .booking-cards-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* ── Individual booking card ───────────────────── */
+        .bk-card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+            overflow: hidden;
+            position: relative;
+            transition: box-shadow 0.25s, transform 0.2s;
+        }
+
+        .bk-card:hover {
+            box-shadow: 0 6px 24px rgba(0,0,0,0.11);
+            transform: translateY(-2px);
+        }
+
+        .bk-card--cancelled {
+            opacity: 0.72;
+        }
+
+        /* Gold top bar */
+        .bk-card-top-bar {
+            height: 5px;
+            background: linear-gradient(90deg, #bfa15f, #746765);
+        }
+
+        .bk-card--cancelled .bk-card-top-bar {
+            background: #ccc;
+        }
+
+        .bk-card-body {
+            padding: 22px 26px 20px;
+        }
+
+        /* Header row */
+        .bk-card-head {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .bk-card-place {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #1a202c;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bk-card-place i {
+            color: #bfa15f;
+            font-size: 1rem;
+        }
+
+        /* Status badge */
+        .bk-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .bk-status--confirmed {
+            background: #e6f4ec;
+            color: #276749;
+        }
+
+        .bk-status--cancelled {
+            background: #fce8e8;
+            color: #c53030;
+        }
+
+        
+
+        /* Details grid */
+        .bk-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 14px 24px;
+            padding: 16px 0;
+            border-top: 1px solid #f0f0f0;
+            border-bottom: 1px solid #f0f0f0;
+            margin-bottom: 16px;
+        }
+
+        .bk-info-item {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .bk-info-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #aaa;
+        }
+
+        .bk-info-value {
+            font-size: 0.93rem;
+            font-weight: 700;
+            color: #2d3748;
+        }
+
+        .bk-info-value--price {
+            font-size: 1.1rem;
+            color: #bfa15f;
+        }
+
+        /* Booking ID */
+        .bk-card-id {
+            font-size: 0.73rem;
+            color: #bbb;
+            margin-bottom: 14px;
+        }
+
+        .bk-card-id code {
+            background: #f5f5f5;
+            padding: 2px 7px;
+            border-radius: 4px;
+            color: #666;
+            font-size: 0.7rem;
+            word-break: break-all;
+        }
+
+        /* Action row */
+        .bk-card-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .bk-cancel-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            border: 1.5px solid #c53030;
+            background: transparent;
+            color: #c53030;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .bk-cancel-btn:hover {
+            background: #c53030;
+            color: #fff;
+        }
+
+        .bk-cancel-btn:disabled {
+            opacity: 0.45;
+            cursor: not-allowed;
+        }
+
+        .bk-view-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            border: 1.5px solid #746765;
+            background: transparent;
+            color: #746765;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .bk-view-btn:hover {
+            background: #746765;
+            color: #fff;
+        }
+
+        /* ── Summary bar at top ────────────────────────── */
+        .bookings-summary-bar {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .summary-chip {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 10px 18px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+            font-size: 0.85rem;
+        }
+
+        .summary-chip i {
+            color: #bfa15f;
+        }
+
+        .summary-chip strong {
+            font-weight: 800;
+            color: #1a202c;
+            font-size: 1rem;
+        }
+
+        /* ── Responsive ────────────────────────────────── */
+        @media (max-width: 560px) {
+            .bk-card-body { padding: 16px 16px 14px; }
+            .bk-card-grid { grid-template-columns: 1fr 1fr; }
+            .bookings-page-title { font-size: 1.25rem; }
+        }
+    </style>
+</head>
+
+<body data-i18n-page-title="bookings.page_title">
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar auth-navbar" id="navbar">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;">
+            <img src="images/logo.png" alt="EGYPTia Logo" class="nav-logo-img" />
+            <div>
+                <div class="nav-logo-text">EGYPTIA</div>
+                <span class="nav-logo-sub">EXPLORE ANCIENT WONDERS</span>
+            </div>
+        </a>
+        <ul class="nav-links"></ul>
+        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="lang-switch">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <a href="profile.html" class="nav-profile-link auth-navbar" aria-label="My Profile" title="My Profile">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
+            aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu mobile-menu--light" id="mobileMenu" role="navigation" aria-label="Main menu"></div>
+
+    <!-- ═══════════════════ MAIN ═══════════════════ -->
+    <main class="bookings-main">
+        <div class="bookings-container">
+
+            <!-- Page header -->
+            <div class="bookings-page-header">
+                <div>
+                    <h1 class="bookings-page-title">
+                        <i class="fa-solid fa-ticket"></i> <span data-i18n="bk.title">My Bookings</span>
+                    </h1>
+                    <p class="bookings-page-subtitle" data-i18n="bk.subtitle">All your confirmed and past reservations</p>
+                </div>
+            </div>
+
+            <div class="bookings-new-panel" id="newBookingSection" tabindex="-1">
+                <h2 data-i18n="bk.new_pick_title">Where would you like to go?</h2>
+                <p data-i18n="bk.new_pick_sub">Choose a place from the list, then open the payment page to finish your booking.</p>
+                <div class="bookings-new-row">
+                    <label for="newBookingPlace" data-i18n="payment.destination">Destination</label>
+                    <select id="newBookingPlace" class="bookings-new-select" aria-label="Bookable destination">
+                        <option value="">—</option>
+                    </select>
+                    <a href="#" class="btn-new-booking" id="newBookingGo" style="margin:0;">
+                        <i class="fa-solid fa-arrow-right"></i> <span data-i18n="bk.new_go_payment">Continue to payment</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Summary chips (filled by JS) -->
+            <div class="bookings-summary-bar" id="summaryBar" style="display:none;">
+                <div class="summary-chip"><i class="fa-solid fa-list-check"></i> <span data-i18n="bk.sum_total">Total</span>: <strong id="sumTotal">0</strong></div>
+                <div class="summary-chip"><i class="fa-solid fa-circle-check"></i> <span data-i18n="bk.sum_confirmed">Confirmed</span>: <strong id="sumConfirmed">0</strong></div>
+                <div class="summary-chip"><i class="fa-solid fa-ban"></i> <span data-i18n="bk.sum_cancelled">Cancelled</span>: <strong id="sumCancelled">0</strong></div>
+            </div>
+
+            <!-- Content area -->
+            <div id="bookingsContent">
+                <div class="bookings-loading">
+                    <i class="fa-solid fa-circle-notch fa-spin"></i>
+                    <span data-i18n="bk.loading">Loading your bookings…</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="auth-footer">
+        <div class="auth-footer-inner">
+            <div class="auth-footer-brand">
+                <div class="auth-footer-logo">
+                    <img src="images/logo.png" alt="EGYPTia Logo" />
+                    <div class="auth-footer-brand-text">
+                        <span class="auth-footer-name">EGYPTIA</span>
+                        <span class="auth-footer-subname">EXPLORE ANCIENT WONDERS</span>
+                    </div>
+                </div>
+                <div class="auth-footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="auth-footer-contact">
+                <p class="auth-footer-contact-heading" data-i18n="auth_footer.contact_heading">contact us</p>
+                <p>hello@egyptia.com</p>
+                <p>+22 103 181 42 00</p>
+            </div>
+            <div class="auth-footer-subscribe">
+                <p class="auth-footer-subscribe-heading" data-i18n="auth_footer.subscribe_heading">SUBSCRIBE</p>
+                <p data-i18n="auth_footer.subscribe_desc">Enter your email to get notified about our new solutions</p>
+                <div class="auth-footer-subscribe-form">
+                    <input type="email" data-i18n-placeholder="auth_footer.email_ph" placeholder="Email" aria-label="Subscribe email" />
+                    <button type="button" aria-label="Subscribe"><i class="fa-solid fa-envelope"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="auth-footer-bottom"></div>
+    </footer>
+
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="places-catalog.js"></script>
+    <script src="Landing.js"></script>
+    <script>
+    (function () {
+        /* ── Auth guard ──────────────────────────────── */
+        var token = localStorage.getItem('accessToken');
+        if (!token) { window.location.href = 'login.html'; return; }
+
+        var origin = window.API_ORIGIN || '';
+        var bookingsCache = null;
+
+        /* ── Bookable places (same list as payment page) ─ */
+        function placeLabel(p) {
+            if (!p) return '';
+            var ar = document.documentElement && document.documentElement.lang === 'ar';
+            if (ar && p.pageTitleAr) return p.pageTitleAr;
+            return p.pageTitle || p.bookName || '';
+        }
+
+        function fillNewBookingSelect() {
+            var sel = document.getElementById('newBookingPlace');
+            if (!sel) return;
+            var places = window.EGYPTIA_PLACES || {};
+            var prev = sel.value;
+            var keys = Object.keys(places);
+            keys.sort(function (a, b) {
+                return (places[a].bookName || '').localeCompare(places[b].bookName || '', undefined, { sensitivity: 'base' });
+            });
+            sel.innerHTML = '';
+            var o0 = document.createElement('option');
+            o0.value = '';
+            o0.textContent = '—';
+            sel.appendChild(o0);
+            keys.forEach(function (k) {
+                var p = places[k];
+                if (!p || !p.bookName) return;
+                var o = document.createElement('option');
+                o.value = p.bookName;
+                o.textContent = placeLabel(p);
+                sel.appendChild(o);
+            });
+            if (prev && Array.from(sel.options).some(function (opt) { return opt.value === prev; })) {
+                sel.value = prev;
+            }
+        }
+
+        function wireNewBooking() {
+            fillNewBookingSelect();
+            var go = document.getElementById('newBookingGo');
+            if (go) {
+                go.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var sel = document.getElementById('newBookingPlace');
+                    if (!sel || !sel.value) {
+                        alert(T('bk.new_pick_required', 'Please choose a destination first.'));
+                        return;
+                    }
+                    window.location.href = 'payment.html?place=' + encodeURIComponent(sel.value);
+                });
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', wireNewBooking);
+        } else {
+            wireNewBooking();
+        }
+        document.addEventListener('egyptia-lang-applied', fillNewBookingSelect);
+
+        function T(k, fb) {
+            if (window.EGYPTIA_T) return window.EGYPTIA_T(k, fb);
+            return fb != null ? fb : '';
+        }
+
+        /* ── Helpers ─────────────────────────────────── */
+        function fmt(raw) {
+            if (!raw) return '—';
+            var d = new Date(raw);
+            return isNaN(d.getTime()) ? raw : d.toLocaleDateString(undefined, { year:'numeric', month:'short', day:'numeric' });
+        }
+
+        function statusLabel(status) {
+            var s = (status || '').toLowerCase();
+            if (s === 'pending') return T('bk.status.pending', 'Pending');
+            if (s === 'cancelled') return T('bk.status.cancelled', 'Cancelled');
+            if (s === 'confirmed') return T('bk.status.confirmed', 'Confirmed');
+            if (!status) return T('bk.status.confirmed', 'Confirmed');
+            return status.charAt(0).toUpperCase() + status.slice(1).toLowerCase();
+        }
+
+        function guestsLine(n) {
+            n = n || 1;
+            if (n === 1) return '1 ' + T('bk.person', 'person');
+            return n + ' ' + T('bk.persons', 'persons');
+        }
+
+        function badgeHtml(status) {
+            var s = (status || '').toLowerCase();
+            var isCan = s === 'cancelled';
+            var cls   = isCan ? 'bk-status--cancelled' : 'bk-status--confirmed';
+            var icon  = isCan ? 'fa-ban' : 'fa-circle-check';
+            var label = statusLabel(status);
+            return '<span class="bk-status ' + cls + '"><i class="fa-solid ' + icon + '"></i> ' + label + '</span>';
+        }
+
+        /* ── Render ──────────────────────────────────── */
+        function render(bookings) {
+            var content = document.getElementById('bookingsContent');
+            var sumBar  = document.getElementById('summaryBar');
+            if (!content) return;
+
+            if (!bookings || bookings.length === 0) {
+                content.innerHTML =
+                    '<div class="bookings-empty">' +
+                    '<i class="fa-solid fa-ticket bookings-empty-icon"></i>' +
+                    '<h3>' + T('bk.empty_title', 'No bookings yet') + '</h3>' +
+                    '<p>' + T('bk.empty_sub', 'Ready to explore Egypt? Book your first tour now.') + '</p>' +
+                    '<a href="tour-detail.html" class="btn-explore"><i class="fa-solid fa-compass"></i> ' + T('bk.explore', 'Explore Tours') + '</a>' +
+                    '</div>';
+                if (sumBar) sumBar.style.display = 'none';
+                return;
+            }
+
+            /* Summary chips */
+            var confirmed = bookings.filter(function(b){ return (b.status||'').toLowerCase() !== 'cancelled'; }).length;
+            var cancelled = bookings.length - confirmed;
+            document.getElementById('sumTotal').textContent     = bookings.length;
+            document.getElementById('sumConfirmed').textContent = confirmed;
+            document.getElementById('sumCancelled').textContent = cancelled;
+            sumBar.style.display = 'flex';
+
+            /* Cards */
+            var html = '<div class="booking-cards-list">';
+            bookings.forEach(function (b) {
+                var isCan = (b.status || '').toLowerCase() === 'cancelled';
+                html += '<div class="bk-card' + (isCan ? ' bk-card--cancelled' : '') + '" data-id="' + b._id + '">';
+                html += '<div class="bk-card-top-bar"></div>';
+                html += '<div class="bk-card-body">';
+
+                /* Head */
+                html += '<div class="bk-card-head">';
+                html += '<div class="bk-card-place"><i class="fa-solid fa-location-dot"></i>' + (b.place || 'Tour') + '</div>';
+                html += badgeHtml(b.status);
+                html += '</div>';
+
+                /* Grid */
+                html += '<div class="bk-card-grid">';
+                html += '<div class="bk-info-item"><span class="bk-info-label">' + T('bk.visit_date', 'Visit Date') + '</span><span class="bk-info-value">' + fmt(b.date) + '</span></div>';
+                html += '<div class="bk-info-item"><span class="bk-info-label">' + T('bk.guests', 'Guests') + '</span><span class="bk-info-value">' + guestsLine(b.noOfGuests) + '</span></div>';
+                html += '<div class="bk-info-item"><span class="bk-info-label">' + T('bk.total_paid', 'Total Paid') + '</span><span class="bk-info-value bk-info-value--price">$' + ((b.cost || 0).toFixed(2)) + '</span></div>';
+                html += '<div class="bk-info-item"><span class="bk-info-label">' + T('bk.payment_method', 'Payment Method') + '</span><span class="bk-info-value">' + (b.paymentMethod || T('payment.opt_card', 'Card')) + '</span></div>';
+                html += '<div class="bk-info-item"><span class="bk-info-label">' + T('bk.booked_on', 'Booked On') + '</span><span class="bk-info-value">' + fmt(b.createdAt) + '</span></div>';
+                html += '</div>';
+
+                /* ID */
+                html += '<div class="bk-card-id">' + T('bk.booking_id', 'Booking ID') + ': <code>' + b._id + '</code></div>';
+
+                /* Actions */
+                html += '<div class="bk-card-actions">';
+                if (!isCan) {
+                    html += '<button class="bk-cancel-btn" data-id="' + b._id + '"><i class="fa-solid fa-ban"></i> ' + T('bk.cancel', 'Cancel') + '</button>';
+                }
+                html += '<a href="payment.html?place=' + encodeURIComponent(b.place || 'Grand Egyptian Museum') + '" class="bk-view-btn"><i class="fa-solid fa-compass"></i> ' + T('bk.book_again', 'Book Again') + '</a>';
+                html += '</div>';
+
+                html += '</div></div>'; /* .bk-card-body + .bk-card */
+            });
+            html += '</div>';
+            content.innerHTML = html;
+
+            /* Cancel wiring */
+            content.querySelectorAll('.bk-cancel-btn').forEach(function (btn) {
+                btn.addEventListener('click', async function () {
+                    var id = btn.dataset.id;
+                    if (!confirm(T('bk.cancel_confirm', 'Cancel this booking?'))) return;
+                    btn.disabled = true;
+                    btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> ' + T('bk.cancelling', 'Cancelling…');
+                    try {
+                        var r = await fetch(origin + '/api/ticket/cancel', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+                            body: JSON.stringify({ id: id }),
+                        });
+                        if (r.ok) {
+                            var card = content.querySelector('.bk-card[data-id="' + id + '"]');
+                            if (card) {
+                                card.classList.add('bk-card--cancelled');
+                                card.querySelector('.bk-card-top-bar').style.background = '#ccc';
+                                var badge = card.querySelector('.bk-status');
+                                if (badge) badge.outerHTML = badgeHtml('cancelled');
+                                btn.remove();
+                                /* Update summary */
+                                var sc = parseInt(document.getElementById('sumConfirmed').textContent || '0') - 1;
+                                var sx = parseInt(document.getElementById('sumCancelled').textContent || '0') + 1;
+                                document.getElementById('sumConfirmed').textContent = Math.max(0, sc);
+                                document.getElementById('sumCancelled').textContent = sx;
+                            }
+                        } else {
+                            var ed = await r.json().catch(function(){return{};});
+                            alert(ed.message || T('bk.alert_cancel_fail', 'Could not cancel booking.'));
+                            btn.disabled = false;
+                            btn.innerHTML = '<i class="fa-solid fa-ban"></i> ' + T('bk.cancel', 'Cancel');
+                        }
+                    } catch (e) {
+                        alert(T('bk.network_err', 'Network error. Please try again.'));
+                        btn.disabled = false;
+                        btn.innerHTML = '<i class="fa-solid fa-ban"></i> ' + T('bk.cancel', 'Cancel');
+                    }
+                });
+            });
+        }
+
+        function tryRender() {
+            if (!bookingsCache) return;
+            render(bookingsCache);
+        }
+
+        document.addEventListener('egyptia-lang-applied', tryRender);
+
+        /* ── Fetch bookings ──────────────────────────── */
+        (async function () {
+            try {
+                var res = await fetch(origin + '/api/ticket/', {
+                    headers: { Authorization: 'Bearer ' + token }
+                });
+                if (res.status === 401 || res.status === 403) {
+                    localStorage.removeItem('accessToken');
+                    window.location.href = 'login.html';
+                    return;
+                }
+                if (!res.ok) throw new Error('API error ' + res.status);
+                bookingsCache = await res.json();
+                tryRender();
+            } catch (err) {
+                console.error(err);
+                document.getElementById('bookingsContent').innerHTML =
+                    '<div class="bookings-empty"><i class="fa-solid fa-triangle-exclamation bookings-empty-icon"></i>' +
+                    '<h3>' + T('bk.err_title', 'Could not load bookings') + '</h3><p>' + T('bk.err_sub', 'Please make sure the server is running and try again.') + '</p></div>';
+            }
+        })();
+    })();
+    </script>
+
+</body>
+
+</html>

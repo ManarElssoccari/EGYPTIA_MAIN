@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up – EGYPTia</title>
+    <meta name="description" content="Create an EGYPTia account to start planning your Egyptian adventure." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body data-i18n-page-title="signup.page_title">
+
+    <!-- ═══════════════════ SIGNUP FORM ═══════════════════ -->
+    <main class="auth-main auth-main--signup">
+        <div class="auth-container auth-container--signup">
+            <div class="auth-lang-row">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <div class="auth-logo-container" style="text-align: center; margin-bottom: 20px;">
+                <img src="images/logo.png" alt="EGYPTia Logo" style="width: 110px; height: auto;" />
+            </div>
+            <h2 class="auth-title auth-title--center" data-i18n="signup.heading">Create your account</h2>
+
+            <form class="auth-form" id="signupForm" novalidate>
+                <div class="form-group">
+                    <label for="signupFirstName" data-i18n="signup.first">First name</label>
+                    <input type="text" id="signupFirstName" name="firstName" data-i18n-placeholder="signup.first" placeholder="First name" autocomplete="given-name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signupLastName" data-i18n="signup.last">Last name</label>
+                    <input type="text" id="signupLastName" name="lastName" data-i18n-placeholder="signup.last" placeholder="Last name" autocomplete="family-name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signupEmail" data-i18n="signup.email">Email address</label>
+                    <input type="email" id="signupEmail" name="email" placeholder="user@gmail.com" autocomplete="email"
+                        required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signupPassword" data-i18n="signup.password">Password</label>
+                    <input type="password" id="signupPassword" name="password" placeholder="••••••••••"
+                        autocomplete="new-password" required />
+                </div>
+
+                <button type="submit" class="auth-btn" id="signupBtn" data-i18n="signup.submit">Sign up</button>
+            </form>
+
+            <p class="auth-divider"><span data-i18n="signup.or_social">Or sign up with</span></p>
+            <div id="googleSignInButton" class="oauth-google-wrap"></div>
+            <button type="button" id="facebookSignInButton" class="auth-btn auth-btn--facebook">
+                <i class="fab fa-facebook-f"></i> <span data-i18n="signup.facebook">Continue with Facebook</span>
+            </button>
+
+            <p class="auth-switch"><span data-i18n="signup.switch_prefix">Already have an account?</span> <a href="login.html" class="auth-switch-link" data-i18n="signup.switch_link">Sign in</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="google-auth-public.js"></script>
+    <script src="facebook-auth-public.js"></script>
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="Landing.js"></script>
+    <script src="oauth.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

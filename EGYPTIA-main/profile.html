@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile – EGYPTia</title>
+    <meta name="description" content="Manage your EGYPTia profile, bookings, and account settings." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="profile.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="profile-page" data-i18n-page-title="profile.page_title">
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar auth-navbar" id="navbar">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;">
+            <img src="images/logo.png" alt="EGYPTia Logo" class="nav-logo-img" />
+            <div>
+                <div class="nav-logo-text">EGYPTIA</div>
+                <span class="nav-logo-sub">EXPLORE ANCIENT WONDERS</span>
+            </div>
+        </a>
+        <ul class="nav-links"></ul>
+        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="lang-switch">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <a href="profile.html" class="nav-profile-link auth-navbar" aria-label="My Profile" title="My Profile"
+                style="color:#333;border-color:#bfa15f;">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
+            aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu mobile-menu--light" id="mobileMenu" role="navigation" aria-label="Main menu"></div>
+
+    <!-- ═══════════════════ PROFILE MAIN ═══════════════════ -->
+    <main class="profile-main">
+        <div class="profile-wrapper">
+
+            <!-- ── LEFT SIDEBAR ── -->
+            <aside class="profile-sidebar">
+                <!-- Avatar -->
+                <div class="profile-avatar-wrap">
+                    <img src="images/profile_avatar.png" alt="User Avatar" class="profile-avatar-img" id="avatarImg" />
+                    <button class="profile-avatar-edit" id="avatarEditBtn" aria-label="Change profile photo"
+                        title="Change photo">
+                        <i class="fa-solid fa-pen"></i>
+                    </button>
+                    <input type="file" id="avatarInput" accept="image/*" style="display:none;" />
+                    <p class="profile-avatar-hint">Tap the pencil to choose a photo, then click <strong>Save</strong> below.</p>
+                </div>
+
+                <!-- User info (filled from API) -->
+                <h2 class="profile-username" id="sidebarDisplayName">…</h2>
+                <div class="profile-user-meta">
+                    <span id="sidebarLocationRow"><i class="fa-solid fa-location-dot"></i> <span id="sidebarLocation">—</span></span>
+                    <span id="sidebarMemberRow"><i class="fa-regular fa-calendar"></i> <span id="sidebarMemberSince">Member since —</span></span>
+                </div>
+
+                <!-- Sidebar nav -->
+                <nav class="profile-nav" aria-label="Profile navigation">
+                    <a href="#profile-info" class="profile-nav-item active" id="navProfileInfo">Profile Informations</a>
+                    <a href="#bookings-section" class="profile-nav-item" id="navBookings">My Bookings</a>
+                    <a href="#security-section" class="profile-nav-item" id="navSecurity">Security</a>
+                </nav>
+                <button type="button" class="profile-logout-btn" id="profileLogoutBtn">
+                    <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Log out
+                </button>
+            </aside>
+
+            <!-- ── RIGHT CONTENT ── -->
+            <section class="profile-content">
+
+                <!-- Profile Section -->
+                <div class="profile-section" id="profile-info">
+                    <h3 class="profile-section-title">Profile</h3>
+
+                    <form class="profile-form" id="profileForm" novalidate>
+                        <div class="profile-field">
+                            <label for="profileFirstName">First name</label>
+                            <input type="text" id="profileFirstName" name="firstName" placeholder="First name" value=""
+                                autocomplete="given-name" required />
+                        </div>
+                        <div class="profile-field">
+                            <label for="profileLastName">Last name</label>
+                            <input type="text" id="profileLastName" name="lastName" placeholder="Last name" value=""
+                                autocomplete="family-name" required />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profileDob">Date of birth</label>
+                            <input type="date" id="profileDob" name="dob" value="" />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profilePhone">Phone</label>
+                            <input type="tel" id="profilePhone" name="phone" placeholder="+46-7644 394 68" value="" />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profileLocation">Location</label>
+                            <input type="text" id="profileLocation" name="location" placeholder="Cairo Egypt"
+                                value="" />
+                        </div>
+
+                        <button type="submit" class="profile-save-btn">Save</button>
+                    </form>
+                </div>
+
+                <!-- Bookings Section -->
+                <div class="profile-section profile-section--bookings" id="bookings-section">
+                    <h3 class="profile-section-title">My Bookings</h3>
+                    <div id="bookingsContainer">
+                        <div class="profile-bookings-loading">
+                            <i class="fa-solid fa-circle-notch fa-spin"></i> Loading your bookings…
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Security Section -->
+                <div class="profile-section profile-section--security" id="security-section">
+                    <h3 class="profile-section-title">Security</h3>
+
+                    <form class="profile-form" id="securityForm" novalidate>
+                        <div class="profile-field">
+                            <label for="securityEmail">Email address</label>
+                            <input type="email" id="securityEmail" name="email" placeholder="you@example.com" value=""
+                                autocomplete="email" />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="securityCurrentPassword">Current password</label>
+                            <input type="password" id="securityCurrentPassword" name="currentPassword"
+                                placeholder="Required to change password" autocomplete="current-password" />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="securityPassword">New password</label>
+                            <input type="password" id="securityPassword" name="password" placeholder="Leave blank to keep"
+                                autocomplete="new-password" />
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="securityConfirmPassword">Confirm new password</label>
+                            <input type="password" id="securityConfirmPassword" name="confirmPassword"
+                                placeholder="••••••••••" autocomplete="new-password" />
+                        </div>
+
+                        <button type="submit" class="profile-save-btn">Update security</button>
+                    </form>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="auth-footer">
+        <div class="auth-footer-inner">
+            <!-- Brand -->
+            <div class="auth-footer-brand">
+                <div class="auth-footer-logo">
+                    <img src="images/logo.png" alt="EGYPTia Logo" />
+                    <div class="auth-footer-brand-text">
+                        <span class="auth-footer-name">EGYPTIA</span>
+                        <span class="auth-footer-subname">EXPLORE ANCIENT WONDERS</span>
+                    </div>
+                </div>
+                <div class="auth-footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="auth-footer-contact">
+                <p class="auth-footer-contact-heading">contact us</p>
+                <p>hello@egyptia.com</p>
+                <p>+22 103 181 42 00</p>
+            </div>
+
+            <!-- Subscribe -->
+            <div class="auth-footer-subscribe">
+                <p class="auth-footer-subscribe-heading">SUBSCRIBE</p>
+                <p>Enter your email to get notified about our new solutions</p>
+                <div class="auth-footer-subscribe-form">
+                    <input type="email" placeholder="Email" aria-label="Subscribe email" />
+                    <button type="button" aria-label="Subscribe"><i class="fa-solid fa-envelope"></i></button>
+                </div>
+            </div>
+
+        </div>
+        <div class="auth-footer-bottom"></div>
+    </footer>
+
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="Landing.js"></script>
+    <script src="profile.js"></script>
+    <script src="profile-api.js"></script>
+</body>
+
+</html>

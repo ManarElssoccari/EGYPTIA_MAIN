@@ -1,0 +1,267 @@
+/* ============================================================
+   EGYPTia – sitewide responsive helpers (load after page CSS)
+   ============================================================ */
+
+/* ─── Base ─────────────────────────────────────────────────── */
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ─── Navbar: hamburger (mobile only) ─────────────────────── */
+.nav-hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    z-index: 1001;
+}
+
+.nav-hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+/* Auth / light navbars: profile icon when shown */
+.auth-navbar .nav-profile-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1.8px solid #333;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.auth-navbar .nav-profile-link:hover {
+    background: #746765;
+    border-color: #746765;
+    color: #fff !important;
+}
+
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        display: none !important;
+    }
+
+    .nav-hamburger {
+        display: flex;
+    }
+
+    .navbar {
+        padding-left: 16px;
+        padding-right: 16px;
+        gap: 8px;
+    }
+
+    .nav-actions {
+        margin-left: auto;
+    }
+}
+
+/* Light dropdown for auth-style navbars */
+.mobile-menu--light {
+    background: #ffffff !important;
+    border-top: 1px solid #e8e8e8 !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.mobile-menu--light a {
+    color: #1a202c !important;
+    border-bottom-color: #eee !important;
+}
+
+.mobile-menu--light a:hover,
+.mobile-menu--light a.active {
+    color: #bfa15f !important;
+}
+
+/* ─── Landing: hero & detail ──────────────────────────────── */
+@media (max-width: 768px) {
+    .detail-hero-title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .detail-hero-content .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .detail-body .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .detail-badges {
+        gap: 8px;
+    }
+
+    .detail-badge {
+        font-size: 0.72rem;
+        padding: 4px 10px;
+    }
+
+    .detail-table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin: 0 -4px;
+        padding: 0 4px;
+    }
+
+    .detail-table {
+        min-width: 480px;
+    }
+
+    .booking-widget {
+        padding: 20px 18px;
+    }
+
+    .hero-content {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .detail-hero {
+        min-height: 340px;
+        height: 50vh;
+    }
+
+    .detail-map {
+        height: 220px;
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .detail-hero-meta {
+        flex-wrap: wrap;
+    }
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+/* ─── Auth pages ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .auth-main {
+        padding-top: 100px;
+        padding-bottom: 40px;
+    }
+
+    .auth-container {
+        padding-left: 20px;
+        padding-right: 20px;
+        max-width: 100%;
+    }
+
+    .auth-title,
+    .auth-title--center {
+        font-size: 1.35rem;
+        margin-bottom: 28px;
+    }
+
+    .auth-footer-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .auth-footer-subscribe-form {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    .auth-footer-subscribe-form input {
+        max-width: none;
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .auth-footer-subscribe-form button {
+        border-left: none;
+        border-top: 1px solid #777;
+        min-height: 44px;
+    }
+
+    .auth-btn {
+        width: 100% !important;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-main {
+        padding-top: 88px;
+    }
+
+    .auth-title--center {
+        font-size: 1.2rem;
+    }
+}
+
+/* ─── Payment / confirmation ───────────────────────────────── */
+@media (max-width: 768px) {
+    .payment-main {
+        padding-top: 88px;
+        padding-bottom: 48px;
+    }
+
+    .payment-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .payment-panel {
+        padding: 24px 18px;
+    }
+
+    .confirmation-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .confirmation-actions .btn-print,
+    .confirmation-actions .btn-home {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+/* Language switcher (used on dark navbar + light pages) */
+.navbar .lang-pill--light,
+.navbar .lang-switch .lang-pill {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.45);
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.navbar .lang-pill--light:hover,
+.navbar .lang-switch .lang-pill:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+}

@@ -1,0 +1,664 @@
+/* ============================================================
+   Profile Page Stylesheet – EGYPTia
+   ============================================================ */
+
+/* Match payment/tour nav: profile icon in light auth navbar */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-page .nav-profile-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1.8px solid currentColor;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.profile-page .nav-profile-link:hover {
+    background-color: #746765;
+    border-color: #746765;
+    color: #fff !important;
+}
+
+/* ─── PROFILE MAIN WRAPPER ──────────────────────────────────── */
+.profile-main {
+    padding-top: 120px;
+    padding-bottom: 60px;
+    min-height: calc(100vh - 350px);
+    background-color: #f5f5f5;
+}
+
+.profile-wrapper {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 0;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+/* ─── SIDEBAR ────────────────────────────────────────────────── */
+.profile-sidebar {
+    width: 210px;
+    min-width: 210px;
+    padding: 36px 0 36px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #ebebeb;
+    background: #ffffff;
+}
+
+/* Avatar */
+.profile-avatar-wrap {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+.profile-avatar-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.profile-avatar-edit {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1.5px solid #d5d5d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 0.75rem;
+    color: #555;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-avatar-hint {
+    margin: 0.65rem 0 0;
+    padding: 0 0.25rem;
+    font-size: 0.78rem;
+    line-height: 1.35;
+    color: #5a6570;
+    text-align: center;
+    max-width: 11rem;
+}
+
+.profile-avatar-edit:hover {
+    background: #bfa15f;
+    color: #fff;
+    border-color: #bfa15f;
+}
+
+/* Username & meta */
+.profile-username {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 8px 0;
+    text-align: center;
+}
+
+.profile-user-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 24px;
+}
+
+.profile-user-meta span {
+    font-size: 0.78rem;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.profile-user-meta span i {
+    font-size: 0.7rem;
+    color: #888;
+}
+
+/* Sidebar nav */
+.profile-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-nav-item {
+    display: block;
+    padding: 12px 22px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #444;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    border-left: 3px solid transparent;
+}
+
+.profile-nav-item:hover {
+    background: #f7f4ef;
+    color: #746765;
+}
+
+.profile-nav-item.active {
+    background: #746765;
+    color: #ffffff;
+    font-weight: 600;
+    border-left-color: #bfa15f;
+}
+
+.profile-nav-item--external {
+    font-size: 0.8rem;
+    color: #5a524f !important;
+}
+
+.profile-nav-item--external:hover {
+    color: #bfa15f !important;
+}
+
+.profile-logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: calc(100% - 44px);
+    margin: 20px 22px 0;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    background: #8b2942;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.profile-logout-btn:hover {
+    background: #6f1f34;
+}
+
+.profile-logout-btn:active {
+    transform: scale(0.98);
+}
+
+.profile-trip-cta {
+    font-size: 0.88rem;
+    color: #4a5568;
+    margin: 0 0 12px 0;
+    line-height: 1.5;
+}
+
+.profile-trip-cta a {
+    color: #746765;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.profile-trip-cta a:hover {
+    color: #bfa15f;
+}
+
+/* ─── CONTENT AREA ───────────────────────────────────────────── */
+.profile-content {
+    flex: 1;
+    padding: 36px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Section */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.profile-section-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 4px 0;
+    padding-bottom: 0;
+}
+
+/* ─── PROFILE FORM ───────────────────────────────────────────── */
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.profile-field label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.profile-field input {
+    background-color: #f7f7f9;
+    border: none;
+    border-radius: 4px;
+    padding: 13px 16px;
+    font-size: 0.9rem;
+    color: #4a5568;
+    width: 100%;
+    outline: none;
+    box-sizing: border-box;
+    transition: background 0.2s;
+}
+
+.profile-field input::placeholder {
+    color: #a0aec0;
+}
+
+.profile-field input:focus {
+    background-color: #edf2f7;
+}
+
+.profile-field--checkbox {
+    margin-bottom: 4px;
+}
+
+.profile-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #4a5568;
+    cursor: pointer;
+    line-height: 1.45;
+}
+
+.profile-checkbox-label input[type="checkbox"] {
+    margin-top: 4px;
+    width: auto;
+    flex-shrink: 0;
+    accent-color: #746765;
+}
+
+/* Date input calendar icon color */
+.profile-field input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+/* ─── SAVE BUTTON ────────────────────────────────────────────── */
+.profile-save-btn {
+    background-color: #746765;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    width: 160px;
+    margin-top: 4px;
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+}
+
+.profile-save-btn:hover {
+    background-color: #5d5150;
+}
+
+/* ─── SECURITY SECTION SEPARATOR ─────────────────────────────── */
+.profile-section--security {
+    border-top: 1px solid #ebebeb;
+    padding-top: 24px;
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 680px) {
+    .profile-wrapper {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        width: 100%;
+        min-width: unset;
+        border-right: none;
+        border-bottom: 1px solid #ebebeb;
+        padding: 28px 20px;
+    }
+
+    .profile-logout-btn {
+        width: 100%;
+        max-width: 280px;
+        margin: 16px auto 0;
+    }
+
+    .profile-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .profile-nav-item {
+        border-left: none;
+        border-bottom: 3px solid transparent;
+    }
+
+    .profile-nav-item.active {
+        border-left-color: transparent;
+        border-bottom-color: #bfa15f;
+    }
+
+    .profile-content {
+        padding: 24px 20px;
+    }
+
+    .profile-save-btn {
+        width: 100%;
+    }
+}
+
+/* ─── TOAST NOTIFICATION ─────────────────────────────────────── */
+.profile-toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.profile-toast--visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.profile-toast--success {
+    background-color: #2f855a;
+}
+
+.profile-toast--error {
+    background-color: #c53030;
+}
+
+.profile-booking-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.profile-booking-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.profile-booking-item:last-child {
+    border-bottom: none;
+}
+.profile-booking-meta {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.35rem;
+}
+.profile-booking-empty {
+    color: #666;
+}
+
+/* ─── BOOKINGS SECTION ───────────────────────────────────── */
+.profile-section--bookings {
+    border-top: 1px solid #ebebeb;
+    padding-top: 24px;
+}
+
+.profile-bookings-loading {
+    color: #888;
+    font-size: 0.9rem;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Empty state */
+.booking-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 20px;
+    gap: 12px;
+    text-align: center;
+    color: #777;
+}
+
+.booking-empty-icon {
+    font-size: 2.5rem;
+    color: #bfa15f;
+    opacity: 0.6;
+}
+
+.booking-empty p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.btn-book-now {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 10px 24px;
+    background: #746765;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-book-now:hover {
+    background: #bfa15f;
+}
+
+/* Cards container */
+.booking-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Individual booking card */
+.booking-card {
+    position: relative;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 18px 20px 18px 28px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: box-shadow 0.2s;
+    overflow: hidden;
+}
+
+.booking-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+}
+
+/* Left accent stripe */
+.booking-card-accent {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    background: linear-gradient(180deg, #bfa15f, #746765);
+    border-radius: 10px 0 0 10px;
+}
+
+.booking-card--cancelled .booking-card-accent {
+    background: #ccc;
+}
+
+.booking-card--cancelled {
+    opacity: 0.7;
+}
+
+/* Header */
+.booking-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.booking-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a202c;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.booking-card-title i {
+    color: #bfa15f;
+}
+
+/* Status badge */
+.booking-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.booking-badge--confirmed {
+    background: #e6f4ec;
+    color: #2f855a;
+}
+
+.booking-badge--cancelled {
+    background: #fce8e8;
+    color: #c53030;
+}
+
+/* Details grid */
+.booking-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px 20px;
+    margin-bottom: 14px;
+}
+
+.booking-card-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.bci-label {
+    font-size: 0.73rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #999;
+}
+
+.bci-value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.bci-value--price {
+    color: #bfa15f;
+    font-size: 1rem;
+}
+
+/* Booking ID */
+.booking-card-id {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin-bottom: 14px;
+}
+
+.booking-card-id code {
+    font-size: 0.72rem;
+    background: #f3f3f3;
+    padding: 2px 6px;
+    border-radius: 3px;
+    color: #555;
+    word-break: break-all;
+}
+
+/* Cancel button */
+.booking-cancel-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 18px;
+    border: 1.5px solid #c53030;
+    background: transparent;
+    color: #c53030;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.booking-cancel-btn:hover {
+    background: #c53030;
+    color: #fff;
+}
+
+.booking-cancel-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .booking-card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

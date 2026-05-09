@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+    <title>Login – EGYPTia</title>
+    <meta name="description" content="Log in to your EGYPTia account to access your bookings and travel plans." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body data-i18n-page-title="login.page_title">
+
+    <!-- ═══════════════════ LOGIN FORM ═══════════════════ -->
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="auth-lang-row">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <div class="auth-logo-container" style="text-align: center; margin-bottom: 20px;">
+                <img src="images/logo.png" alt="EGYPTia Logo" style="width: 110px; height: auto;" />
+            </div>
+            <h2 class="auth-title auth-title--center" data-i18n="login.heading">Welcome back! Please log in to your account</h2>
+
+            <form class="auth-form" id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="loginEmail" data-i18n="login.email">Email address</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="user@gmail.com" autocomplete="email"
+                        required />
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword" data-i18n="login.password">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="••••••••••"
+                        autocomplete="current-password" required />
+                </div>
+
+                <button type="submit" class="auth-btn" id="loginBtn" data-i18n="login.submit">Log in</button>
+            </form>
+
+            <p class="auth-divider"><span data-i18n="login.or_social">Or continue with</span></p>
+            <div id="googleSignInButton" class="oauth-google-wrap"></div>
+            <button type="button" id="facebookSignInButton" class="auth-btn auth-btn--facebook">
+                <i class="fab fa-facebook-f"></i> <span data-i18n="login.facebook">Continue with Facebook</span>
+            </button>
+
+             <p class="auth-switch"><span data-i18n="login.switch_prefix">Don't have an account?</span> <a href="signup.html" class="auth-switch-link" data-i18n="login.switch_link">Sign up</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="google-auth-public.js"></script>
+    <script src="facebook-auth-public.js"></script>
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="Landing.js"></script>
+    <script src="oauth.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

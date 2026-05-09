@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment – EGYPTia</title>
+    <meta name="description" content="Complete your booking payment securely on EGYPTia." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="payment.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="payment-page" data-i18n-page-title="payment.page_title">
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar auth-navbar" id="navbar">
+        <a href="index.html" class="nav-logo" style="text-decoration:none;">
+            <img src="images/logo.png" alt="EGYPTia Logo" class="nav-logo-img" />
+            <div>
+                <div class="nav-logo-text">EGYPTIA</div>
+                <span class="nav-logo-sub">EXPLORE ANCIENT WONDERS</span>
+            </div>
+        </a>
+        <ul class="nav-links"></ul>
+        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="lang-switch">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <a href="profile.html" class="nav-profile-link auth-navbar" aria-label="My Profile" title="My Profile">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
+            aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu mobile-menu--light" id="mobileMenu" role="navigation" aria-label="Main menu"></div>
+
+    <!-- ═══════════════════ PAYMENT MAIN ═══════════════════ -->
+    <main class="payment-main">
+        <div class="payment-container">
+
+            <!-- ── LEFT: Payment Method ── -->
+            <div>
+                <!-- Breadcrumb -->
+                <div class="payment-breadcrumb">
+                    <span class="crumb-done" data-i18n="payment.breadcrumb_booking">Booking</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <span class="crumb-active" data-i18n="payment.breadcrumb_payment">Payment</span>
+                </div>
+
+                <div class="payment-panel">
+                    <h2 class="payment-panel-title" data-i18n="payment.method_title">Payment method</h2>
+
+                    <!-- Saved Cards (populated by JS from localStorage) -->
+                    <div class="card-list" id="cardList"></div>
+
+                    <!-- Add Payment Method -->
+                    <div class="add-payment-row" id="addPaymentToggle" role="button" tabindex="0" aria-expanded="false">
+                        <i class="fa-solid fa-plus"></i>
+                        <span data-i18n="payment.add_method">Add payment method</span>
+                    </div>
+
+                    <!-- Add Card Form (toggled) -->
+                    <div class="add-card-form" id="addCardForm">
+                        <div>
+                            <label for="cardName" data-i18n="payment.cardholder">Cardholder name</label>
+                            <input type="text" id="cardName" placeholder="Name on card" autocomplete="cc-name" />
+                        </div>
+                        <div>
+                            <label for="cardNumber" data-i18n="payment.card_number">Card number</label>
+                            <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19"
+                                autocomplete="cc-number" />
+                        </div>
+                        <div class="form-row">
+                            <div>
+                                <label for="cardExpiry" data-i18n="payment.expiry">Expiry date</label>
+                                <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5"
+                                    autocomplete="cc-exp" />
+                            </div>
+                            <div>
+                                <label for="cardCVV" data-i18n="payment.cvv">CVV</label>
+                                <input type="text" id="cardCVV" placeholder="•••" maxlength="4" autocomplete="cc-csc" />
+                            </div>
+                        </div>
+                        <button type="button" class="add-card-submit-btn" id="saveCardBtn" data-i18n="payment.save_card">Save card</button>
+                    </div>
+
+                    <!-- Accepted payment brand logos -->
+                    <div class="payment-brands">
+                        <i class="fa-brands fa-cc-mastercard" style="font-size:1.8rem;color:#eb001b;"
+                            title="Mastercard"></i>
+                        <i class="fa-brands fa-cc-visa" style="font-size:1.8rem;color:#1a1f71;" title="Visa"></i>
+                        <i class="fa-brands fa-cc-amex" style="font-size:1.8rem;color:#007bc1;"
+                            title="American Express"></i>
+                        <i class="fa-brands fa-cc-discover" style="font-size:1.8rem;color:#f76f20;"
+                            title="Discover"></i>
+                        <i class="fa-brands fa-google-pay" style="font-size:1.8rem;color:#555;" title="Google Pay"></i>
+                        <i class="fa-brands fa-apple-pay" style="font-size:1.8rem;color:#000;" title="Apple Pay"></i>
+                        <i class="fa-brands fa-cc-paypal" style="font-size:1.8rem;color:#003087;" title="PayPal"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── RIGHT: Booking Summary ── -->
+            <div class="booking-summary-card">
+                <h3 class="booking-summary-title" data-i18n="payment.summary_title">Booking</h3>
+
+                <input type="hidden" id="summaryPlace" value="" />
+
+                <div class="booking-summary-field">
+                    <label for="summaryPlaceSelect" data-i18n="payment.destination">Destination</label>
+                    <select id="summaryPlaceSelect" class="summary-place-select" style="width:100%; max-width:100%; padding:10px 12px; border-radius:8px; border:1px solid #ddd; font-size:0.95rem; font-weight:600; background:#fff;">
+                        <option value="">—</option>
+                    </select>
+                </div>
+
+                <div class="booking-summary-field">
+                    <label for="summaryDate" data-i18n="payment.date">Date</label>
+                    <input type="date" id="summaryDate" />
+                </div>
+
+                <div class="booking-summary-field">
+                    <label for="summaryGuests" data-i18n="payment.guests">Number of guests</label>
+                    <select id="summaryGuests">
+                        <option value="1">1 adult</option>
+                        <option value="2" selected>2 adults</option>
+                        <option value="3">3 adults</option>
+                        <option value="4">4 adults</option>
+                        <option value="5">5 adults</option>
+                    </select>
+                </div>
+
+                <div class="booking-subtotal-area">
+                    <div class="booking-subtotal-label" data-i18n="payment.subtotal">Subtotal</div>
+                    <div class="booking-subtotal-amount" id="subtotalDisplay">$40.00</div>
+                </div>
+
+                <button type="button" class="confirm-booking-btn" id="confirmBookingBtn" data-i18n="payment.confirm">
+                    Confirm booking
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="auth-footer">
+        <div class="auth-footer-inner">
+            <div class="auth-footer-brand">
+                <div class="auth-footer-logo">
+                    <img src="images/logo.png" alt="EGYPTia Logo" />
+                    <div class="auth-footer-brand-text">
+                        <span class="auth-footer-name">EGYPTIA</span>
+                        <span class="auth-footer-subname">EXPLORE ANCIENT WONDERS</span>
+                    </div>
+                </div>
+                <div class="auth-footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="auth-footer-contact">
+                <p class="auth-footer-contact-heading">contact us</p>
+                <p>hello@egyptia.com</p>
+                <p>+22 103 181 42 00</p>
+            </div>
+            <div class="auth-footer-subscribe">
+                <p class="auth-footer-subscribe-heading">SUBSCRIBE</p>
+                <p>Enter your email to get notified about our new solutions</p>
+                <div class="auth-footer-subscribe-form">
+                    <input type="email" placeholder="Email" aria-label="Subscribe email" />
+                    <button type="button" aria-label="Subscribe"><i class="fa-solid fa-envelope"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="auth-footer-bottom"></div>
+    </footer>
+
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="places-catalog.js"></script>
+    <script src="Landing.js"></script>
+    <script src="payment.js"></script>
+</body>
+
+</html>

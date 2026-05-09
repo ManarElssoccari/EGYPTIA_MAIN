@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Confirmed – EGYPTia</title>
+    <meta name="description"
+        content="Your EGYPTia booking is confirmed. Print your ticket and get ready for an unforgettable experience." />
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="payment.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body data-i18n-page-title="confirm.page_title">
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar auth-navbar" id="navbar">
+        <div class="nav-logo">
+            <img src="images/logo.png" alt="EGYPTia Logo" class="nav-logo-img" />
+            <div>
+                <div class="nav-logo-text">EGYPTIA</div>
+                <span class="nav-logo-sub">EXPLORE ANCIENT WONDERS</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <!-- Navigation links removed as requested -->
+        </ul>
+        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="lang-switch">
+                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <a href="profile.html" class="nav-profile-link auth-navbar" aria-label="My Profile" title="My Profile">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
+            aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu mobile-menu--light" id="mobileMenu" role="navigation" aria-label="Main menu">
+        <!-- Navigation links removed as requested -->
+    </div>
+
+    <!-- ═══════════════════ CONFIRMATION HERO ═══════════════════ -->
+    <main class="confirmation-main">
+        <div class="confirmation-hero">
+            <div class="confirmation-hero-bg"></div>
+
+            <div class="confirmation-hero-content">
+                <!-- Success message -->
+                <p class="confirmation-message">
+                    Thank you for your purchase! Your payment was successful. You can<br />
+                    now print your ticket and get ready for an unforgettable experience.
+                </p>
+
+                <!-- Ticket -->
+                <div class="ticket-wrap" id="ticketWrap">
+
+                    <!-- Left: Details -->
+                    <div class="ticket-left">
+                        <div class="ticket-logo">
+                            <img src="images/logo.png" alt="EGYPTia Logo" />
+                            <span class="ticket-logo-text">EGYPTIA</span>
+                        </div>
+
+                        <div class="ticket-info-grid">
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.destination">Destination</label>
+                                <span id="ticketDest">Grand Egyptian Museum</span>
+                            </div>
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.location_label">Location</label>
+                                <span>Cairo, Egypt</span>
+                            </div>
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.date">Date</label>
+                                <span id="ticketDate">10/12/2021</span>
+                            </div>
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.guests">Guests</label>
+                                <span id="ticketGuests">2 Adults</span>
+                            </div>
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.total">Total paid</label>
+                                <span id="ticketTotal">$78.90</span>
+                            </div>
+                            <div class="ticket-info-item">
+                                <label data-i18n="confirm.booking_id">Booking ID</label>
+                                <span id="ticketId">EGY-2021-8847</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: QR Code -->
+                    <div class="ticket-right">
+                        <img src="images/qr_ticket.png" alt="Booking QR Code" class="ticket-qr" />
+                        <p class="ticket-qr-label" data-i18n-html="confirm.scan">Scan at entrance<br />to validate your ticket</p>
+                    </div>
+
+                </div>
+
+                <!-- Action buttons -->
+                <div class="confirmation-actions">
+                    <button class="btn-print" onclick="window.print()">
+                        <i class="fa-solid fa-print"></i> <span data-i18n="confirm.print">Print ticket</span>
+                    </button>
+                    <a href="my-bookings.html" class="btn-home">
+                        <i class="fa-solid fa-ticket"></i> <span data-i18n="confirm.back">My bookings</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="auth-footer">
+        <div class="auth-footer-inner">
+            <div class="auth-footer-brand">
+                <div class="auth-footer-logo">
+                    <img src="images/logo.png" alt="EGYPTia Logo" />
+                    <div class="auth-footer-brand-text">
+                        <span class="auth-footer-name">EGYPTIA</span>
+                        <span class="auth-footer-subname">EXPLORE ANCIENT WONDERS</span>
+                    </div>
+                </div>
+                <div class="auth-footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <div class="auth-footer-contact">
+                <p class="auth-footer-contact-heading">contact us</p>
+                <p>hello@egyptia.com</p>
+                <p>+22 103 181 42 00</p>
+            </div>
+            <div class="auth-footer-subscribe">
+                <p class="auth-footer-subscribe-heading">SUBSCRIBE</p>
+                <p>Enter your email to get notified about our new solutions</p>
+                <div class="auth-footer-subscribe-form">
+                    <input type="email" placeholder="Email" aria-label="Subscribe email" />
+                    <button type="button" aria-label="Subscribe"><i class="fa-solid fa-envelope"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="auth-footer-bottom"></div>
+    </footer>
+
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="Landing.js"></script>
+    <script src="payment.js"></script>
+</body>
+
+</html>

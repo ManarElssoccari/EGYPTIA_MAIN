@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Location Details – EGYPTia</title>
+    <link rel="stylesheet" href="landing style.css" />
+    <link rel="stylesheet" href="site-responsive.css" />
+    <link rel="stylesheet" href="image-detail.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body data-i18n-page-title="image.page_title">
+
+    <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <img src="images/logo.png" alt="EGYPTia Logo" style="width: 70px; height: 70px; object-fit: contain; margin-right: 10px;" />
+            <div>
+                <div class="nav-logo-text">EGYPTia</div>
+                <span class="nav-logo-sub">Discover Egypt</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
+            <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
+        </ul>
+        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
+            <div class="lang-switch">
+                <button type="button" class="lang-pill lang-pill--light" data-set-lang="en" data-i18n="lang.en">EN</button>
+                <button type="button" class="lang-pill lang-pill--light" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
+            </div>
+            <a href="profile.html" class="nav-profile-link" aria-label="My Profile" title="My Profile"
+                style="color:#fff;border-color:#fff;">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+        <button type="button" class="nav-hamburger" id="navHamburger" data-i18n-aria-label="nav.open_menu" aria-label="Open menu" aria-expanded="false"
+            aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Main menu">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+        <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
+        <a href="profile.html" data-i18n="nav.profile">My profile</a>
+    </div>
+
+    <!-- ═══════════════════ IMAGE HERO ═══════════════════ -->
+    <section class="image-detail-hero">
+        <div class="image-hero-overlay"></div>
+        <img id="detail-main-img" src="images/hero_home.png" alt="Location" />
+        <div class="image-hero-content container">
+            <a href="#" onclick="history.back(); return false;" class="back-link"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="img.back">Go Back</span></a>
+            <h1 id="detail-title" class="hero-title animate-in">Location Details</h1>
+            <p id="detail-subtitle" class="hero-desc animate-in" data-i18n="img.hero_sub">Discover the secrets and marvels captured within this frame.</p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ IN-DEPTH ANALYSIS ═══════════════════ -->
+    <section class="detail-analysis">
+        <div class="container">
+            <div class="analysis-grid">
+                
+                <!-- Main Info -->
+                <div class="analysis-main animate-in">
+                    <div class="badge badge-gold" style="margin-bottom: 15px;" data-i18n="img.overview_badge">Overview</div>
+                    <h2 class="section-title" data-i18n="img.overview_title">Everything In The Image</h2>
+                  <p id="detail-description" class="lead-text">Loading...</p> 
+
+                    <div class="deep-dive-section">
+                        <h3><i class="fa-solid fa-landmark"></i> <span data-i18n="img.hist_h">Historical Significance</span></h3>
+                        <p id="historical-info" data-i18n="img.hist_p">This location holds monumental importance in the timeline of ancient Egypt. The structures and landscapes you see are testaments to civilizations that shaped modern history, preserving layers of architectural and cultural mastery that have survived millennia.</p>
+                    </div>
+
+                    <div class="deep-dive-section">
+                        <h3><i class="fa-solid fa-camera"></i> <span data-i18n="img.vis_h">Visual Elements</span></h3>
+                        <p id="visual-info" data-i18n="img.vis_p">Notice the intricate monumental design and the geographical framing. Everything captured in this view is part of an orchestrated harmony between nature and human endeavor, characteristics typical of Egypt's greatest historical and coastal destinations.</p>
+                    </div>
+                </div>
+
+                <!-- Sidebar Context -->
+                <aside class="analysis-sidebar animate-in delay-1">
+                    <div class="sidebar-box">
+                        <h3 data-i18n="img.insights_h">Key Insights</h3>
+                        <ul class="insights-list">
+                            <li>
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <div>
+                                    <strong data-i18n="img.ins_region_lbl">Region</strong>
+                                    <span id="insight-region">Egypt, North Africa</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-compass"></i>
+                                <div>
+                                    <strong data-i18n="img.ins_type_lbl">Experience Type</strong>
+                                    <span id="insight-type">Cultural / Sightseeing</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-star"></i>
+                                <div>
+                                    <strong data-i18n="img.ins_rating_lbl">Visitor Rating</strong>
+                                    <span data-i18n="img.ins_rating_val">4.9 / 5.0 Highly Recommended</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-box cta-box">
+    <h3 data-i18n="img.cta_h">Ready to see it in person?</h3>
+    <p data-i18n="img.cta_p">Experience these breathtaking sights for yourself on one of our exclusive tours.</p>
+    <a id="directBookBtn" href="#" class="btn btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-solid fa-ticket"></i> <span>Book Now</span>
+    </a>
+</div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <div class="nav-logo-icon">🏛️</div>
+                        <div>
+                            <div class="footer-brand" data-i18n="index.footer_brand">EGYPTia</div>
+                            <div class="footer-tagline" data-i18n="index.footer_tagline">Discover Egypt</div>
+                        </div>
+                    </div>
+                    <p class="footer-desc" data-i18n="dest.footer_desc">Your premier gateway to the wonders of ancient Egypt. We craft unforgettable
+                        journeys through history, culture, and adventure.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-heading" data-i18n="footer.contact">Contact Us</div>
+                    <ul class="footer-links">
+                        <li class="footer-contact-item"><span><i class="fa-solid fa-envelope"></i></span><span>hello@egyptia.com</span></li>
+                        <li class="footer-contact-item"><span><i class="fa-solid fa-phone"></i></span><span>+20 100 123 4567</span></li>
+                        <li class="footer-contact-item"><span><i class="fa-solid fa-location-dot"></i></span><span>Cairo, Egypt</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-heading" data-i18n="footer.quick">Quick Links</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
+                        <li><a href="tour-detail.html" data-i18n="index.footer_link_gem">Grand Egyptian Museum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subscribe">
+                    <div class="footer-heading" data-i18n="footer.subscribe">Subscribe</div>
+                    <p data-i18n="footer.subscribe_desc">Get the latest travel tips and exclusive offers delivered to your inbox.</p>
+                    <div class="footer-subscribe-form">
+                        <input type="email" data-i18n-placeholder="footer.email_ph" placeholder="Your email address" aria-label="Email for newsletter" />
+                        <button type="button"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.rights">© 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="api-config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="Landing.js"></script>
+    <script src="image-detail.js"></script>
+</body>
+</html>
