@@ -1,435 +1,1069 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Destinations – EGYPTia | Explore Egypt's Top Places</title>
-    <meta name="description"
-        content="Explore Egypt's top destinations — Cairo, Luxor, Aswan, Hurghada, Sharm El Sheikh and more. Find cultural, coastal, and adventure tourism across Egypt." />
+    <meta
+      name="description"
+      content="Explore Egypt's top destinations — Cairo, Luxor, Aswan, Hurghada, Sharm El Sheikh and more. Find cultural, coastal, and adventure tourism across Egypt."
+    />
     <link rel="stylesheet" href="landing style.css" />
     <link rel="stylesheet" href="site-responsive.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-</head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
 
-<body data-i18n-page-title="dest.page_title">
-
+  <body data-i18n-page-title="dest.page_title">
     <!-- ═══════════════════ NAVBAR ═══════════════════ -->
     <nav class="navbar" id="navbar">
-        <div class="nav-logo">
-            <img src="images/logo.png" alt="EGYPTia Logo" style="width: 70px; height: 70px; object-fit: contain; margin-right: 10px;" />
-            <div>
-                <div class="nav-logo-text">EGYPTia</div>
-                <span class="nav-logo-sub">Discover Egypt</span>
-            </div>
+      <div class="nav-logo">
+        <img
+          src="images/logo.png"
+          alt="EGYPTia Logo"
+          style="
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            margin-right: 10px;
+          "
+        />
+        <div>
+          <div class="nav-logo-text">EGYPTia</div>
+          <span class="nav-logo-sub">Discover Egypt</span>
         </div>
-        <ul class="nav-links">
-            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-            <li><a href="destinations.html" class="active" data-i18n="nav.destinations">Destinations</a></li>
-            <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
-        </ul>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li>
+          <a
+            href="destinations.html"
+            class="active"
+            data-i18n="nav.destinations"
+            >Destinations</a
+          >
+        </li>
+        <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
+      </ul>
 
-        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
-            <div class="lang-switch" role="group" aria-label="Language">
-                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
-                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
-            </div>
-            <a href="profile.html" class="nav-profile-link" aria-label="My Profile" title="My Profile"
-                style="color:#fff;border-color:#fff;">
-                <i class="fa-solid fa-user"></i>
-            </a>
+      <div
+        class="nav-actions"
+        style="display: flex; align-items: center; gap: 10px"
+      >
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="lang-pill"
+            data-set-lang="en"
+            data-i18n="lang.en"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-pill"
+            data-set-lang="ar"
+            data-i18n="lang.ar"
+          >
+            عربي
+          </button>
         </div>
-        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
-            aria-controls="mobileMenu">
-            <span></span><span></span><span></span>
-        </button>
+        <a
+          href="profile.html"
+          class="nav-profile-link"
+          aria-label="My Profile"
+          title="My Profile"
+          style="color: #fff; border-color: #fff"
+        >
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+      <button
+        type="button"
+        class="nav-hamburger"
+        id="navHamburger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span><span></span><span></span>
+      </button>
     </nav>
-    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Main menu">
-        <a href="index.html" data-i18n="nav.home">Home</a>
-        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
-        <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
-        <a href="profile.html" data-i18n="nav.profile">My profile</a>
+    <div
+      class="mobile-menu"
+      id="mobileMenu"
+      role="navigation"
+      aria-label="Main menu"
+    >
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+      <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
+      <a href="profile.html" data-i18n="nav.profile">My profile</a>
     </div>
 
     <!-- ═══════════════════ HERO ══════════════════════ -->
     <section class="hero hero-dest" id="home">
-        <div class="hero-bg" style="background-image: url('images/e10af5a86ed0a82a8cd63282dd40c4df61379cc5.png');"></div>
-        <div class="hero-content">
-            <div class="hero-eyebrow" data-i18n="dest.hero_eyebrow">✦ Explore the Land of Pharaohs ✦</div>
-            <h1 class="hero-title" data-i18n="dest.hero_title">Destinations</h1>
-            <p class="hero-desc" data-i18n="dest.hero_desc">
-                Epic landscapes, ancient marvels, turquoise seas — discover the full spectrum of Egypt's incredible
-                destinations.
-            </p>
-            <div class="hero-search">
-                <input type="text" id="destSearch" data-i18n-placeholder="dest.search_ph" placeholder="Search destinations…"
-                    aria-label="Search destinations" />
-                <button class="hero-search-btn" aria-label="Search">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </button>
-            </div>
+      <div
+        class="hero-bg"
+        style="
+          background-image: url(&quot;images/e10af5a86ed0a82a8cd63282dd40c4df61379cc5.png&quot;);
+        "
+      ></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-i18n="dest.hero_eyebrow">
+          ✦ Explore the Land of Pharaohs ✦
         </div>
+        <h1 class="hero-title" data-i18n="dest.hero_title">Destinations</h1>
+        <p class="hero-desc" data-i18n="dest.hero_desc">
+          Epic landscapes, ancient marvels, turquoise seas — discover the full
+          spectrum of Egypt's incredible destinations.
+        </p>
+        <div class="hero-search">
+          <input
+            type="text"
+            id="destSearch"
+            data-i18n-placeholder="dest.search_ph"
+            placeholder="Search destinations…"
+            aria-label="Search destinations"
+          />
+          <button class="hero-search-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ TOP DESTINATIONS ══════════ -->
     <section class="top-dest-section">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="dest.top_badge">Top Destinations</div>
-            <h2 class="section-title" data-i18n="dest.top_title">Where Would You Like to Go?</h2>
-            <p class="section-subtitle" data-i18n="dest.top_sub">Cherry-picked experiences across Egypt's most beloved landmarks and cities.</p>
-
-            <div class="top-dest-slider">
-                <div class="top-dest-track" id="destTrack">
-                    <div class="top-dest-card" data-book-place="Hurghada">
-                        <img src="images/sharm_beach.png" alt="Hurghada" loading="lazy" />
-                        <div class="top-dest-card-badge" data-i18n="dest.badge_popular">Popular</div>
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_hurghada_t">Hurghada</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_hurghada_s">Red Sea Riviera, Egypt</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Cairo">
-                        <img src="images/cairo_city.png" alt="Khan El Khalili" loading="lazy" />
-                        <div class="top-dest-card-badge" data-i18n="dest.badge_trending">Trending</div>
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_khan_t">Khan El Khalili</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_khan_s">Historic Bazaar, Cairo</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Luxor">
-                        <img src="images/luxor_temple.png" alt="Luxor" loading="lazy" />
-                        <div class="top-dest-card-badge" data-i18n="dest.badge_featured">Featured</div>
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_luxor_t">Luxor Temples</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_luxor_s">Upper Egypt's crown jewel</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Aswan">
-                        <img src="images/aswan_nile.png" alt="Aswan" loading="lazy" />
-                        <div class="top-dest-card-badge" data-i18n="dest.badge_featured">Featured</div>
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_aswan_t">Aswan &amp; the Nile</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_aswan_s">Feluccas, islands &amp; Nubian culture</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Sharm El Sheikh">
-                        <img src="images/sharm_beach.png" alt="Sharm El Sheikh" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Sharm El Sheikh</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Sinai reefs &amp; resorts</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Dahab">
-                        <img src="images/Dahab.jpg" alt="Dahab" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Dahab</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Bohemian Beach Town &amp; South Sinal</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Siwa Oasis">
-                        <img src="images/Siwa.png" alt="Siwa Oasis" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Siwa Oasis</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Desert Paradise &amp; Western Egypt</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Alexandria">
-                        <img src="images/Alex.jpg" alt="Alexandria" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Alexandria</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Mediterranean Coast &amp; Egypt</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Marsa Alam">
-                        <img src="images/marsa-alam-airport.webp" alt="Marsa Alam" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Marsa Alam</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Diving Paradise &amp; Red Sea</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Nuweiba">
-                        <img src="images/179917583-Nuweiba.jpg" alt="Nuweiba" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Nuweiba</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Peaceful Coastal Escape &amp; Sinai</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Fayoum">
-                        <img src="images/Fayoum.webp" alt="Fayoum" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Fayoum</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Nature Escape  &amp; Near Cairo </div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Ras Shitan">
-                        <img src="images/Ras Shitan.jpg" alt="Ras Shitan" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Ras Shitan</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Beach Camps &amp; Stargazing, Sinai</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="Ras Mohamed">
-                        <img src="images/Ras Mohamed.jpeg "alt="Ras Mohamed" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">Ras Mohamed</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Marine National Park  &amp; Sinai</div>
-                        </div>
-                    </div>
-                    <div class="top-dest-card" data-book-place="White Desert">
-                        <img src="images/White Desert.jpg "alt="White Desert" loading="lazy" />
-                        <div class="top-dest-card-overlay">
-                            <div class="top-dest-card-title" data-i18n="dest.slider_sharm_t">White Desert</div>
-                            <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">Surreal Rock Formations, Egypt </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="slider-controls">
-                <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <button class="slider-btn next " id="sliderNext" aria-label="Next">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-            </div>
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="dest.top_badge"
+        >
+          Top Destinations
         </div>
-        
+        <h2 class="section-title" data-i18n="dest.top_title">
+          Where Would You Like to Go?
+        </h2>
+        <p class="section-subtitle" data-i18n="dest.top_sub">
+          Cherry-picked experiences across Egypt's most beloved landmarks and
+          cities.
+        </p>
+
+        <div class="top-dest-slider">
+          <div class="top-dest-track" id="destTrack">
+            <div class="top-dest-card" data-book-place="Hurghada">
+              <img src="images/sharm_beach.png" alt="Hurghada" loading="lazy" />
+              <div class="top-dest-card-badge" data-i18n="dest.badge_popular">
+                Popular
+              </div>
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_hurghada_t"
+                >
+                  Hurghada
+                </div>
+                <div
+                  class="top-dest-card-sub"
+                  data-i18n="dest.slider_hurghada_s"
+                >
+                  Red Sea Riviera, Egypt
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Cairo">
+              <img
+                src="images/cairo_city.png"
+                alt="Khan El Khalili"
+                loading="lazy"
+              />
+              <div class="top-dest-card-badge" data-i18n="dest.badge_trending">
+                Trending
+              </div>
+              <div class="top-dest-card-overlay">
+                <div class="top-dest-card-title" data-i18n="dest.slider_khan_t">
+                  Khan El Khalili
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_khan_s">
+                  Historic Bazaar, Cairo
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Luxor">
+              <img src="images/luxor_temple.png" alt="Luxor" loading="lazy" />
+              <div class="top-dest-card-badge" data-i18n="dest.badge_featured">
+                Featured
+              </div>
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_luxor_t"
+                >
+                  Luxor Temples
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_luxor_s">
+                  Upper Egypt's crown jewel
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Aswan">
+              <img src="images/aswan_nile.png" alt="Aswan" loading="lazy" />
+              <div class="top-dest-card-badge" data-i18n="dest.badge_featured">
+                Featured
+              </div>
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_aswan_t"
+                >
+                  Aswan &amp; the Nile
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_aswan_s">
+                  Feluccas, islands &amp; Nubian culture
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Sharm El Sheikh">
+              <img
+                src="images/sharm_beach.png"
+                alt="Sharm El Sheikh"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Sharm El Sheikh
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Sinai reefs &amp; resorts
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Dahab">
+              <img src="images/Dahab.jpg" alt="Dahab" loading="lazy" />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Dahab
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Bohemian Beach Town &amp; South Sinal
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Siwa Oasis">
+              <img src="images/Siwa.png" alt="Siwa Oasis" loading="lazy" />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Siwa Oasis
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Desert Paradise &amp; Western Egypt
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Alexandria">
+              <img src="images/Alex.jpg" alt="Alexandria" loading="lazy" />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Alexandria
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Mediterranean Coast &amp; Egypt
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Marsa Alam">
+              <img
+                src="images/marsa-alam-airport.webp"
+                alt="Marsa Alam"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Marsa Alam
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Diving Paradise &amp; Red Sea
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Nuweiba">
+              <img
+                src="images/179917583-Nuweiba.jpg"
+                alt="Nuweiba"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Nuweiba
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Peaceful Coastal Escape &amp; Sinai
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Fayoum">
+              <img src="images/Fayoum.webp" alt="Fayoum" loading="lazy" />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Fayoum
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Nature Escape &amp; Near Cairo
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Ras Shitan">
+              <img
+                src="images/Ras Shitan.jpg"
+                alt="Ras Shitan"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Ras Shitan
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Beach Camps &amp; Stargazing, Sinai
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="Ras Mohamed">
+              <img
+                src="images/Ras Mohamed.jpeg "
+                alt="Ras Mohamed"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  Ras Mohamed
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Marine National Park &amp; Sinai
+                </div>
+              </div>
+            </div>
+            <div class="top-dest-card" data-book-place="White Desert">
+              <img
+                src="images/White Desert.jpg "
+                alt="White Desert"
+                loading="lazy"
+              />
+              <div class="top-dest-card-overlay">
+                <div
+                  class="top-dest-card-title"
+                  data-i18n="dest.slider_sharm_t"
+                >
+                  White Desert
+                </div>
+                <div class="top-dest-card-sub" data-i18n="dest.slider_sharm_s">
+                  Surreal Rock Formations, Egypt
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="slider-btn next" id="sliderNext" aria-label="Next">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ POPULAR CITIES ═══════════ -->
     <section class="popular-cities">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="dest.cities_badge">Explore Popular Cities</div>
-            <h2 class="section-title" style="margin-bottom:28px;" data-i18n="dest.cities_title">Discover Egypt City by City</h2>
-            <div class="city-tabs">
-                <button type="button" class="city-tab active" data-city="cairo" data-i18n="dest.tab_cairo">Cairo</button>
-                <button type="button" class="city-tab" data-city="Giza" data-i18n="dest.tab_Giza">Giza</button>
-                <button type="button" class="city-tab" data-city="Luxor" data-i18n="dest.tab_Luxor">Luxor</button>
-                <button type="button" class="city-tab" data-city="Aswan" data-i18n="dest.tab_Aswan">Aswan</button>
-                <button type="button" class="city-tab" data-city="Alexandria" data-i18n="dest.tab_Alexandria">Alexandria</button>
-                <button type="button" class="city-tab" data-city="SharmElSheikh" data-i18n="dest.tab_SharmElSheikh">Sharm El Sheikh</button>
-                <button type="button" class="city-tab" data-city="Dahab" data-i18n="dest.tab_Dahab">Dahab</button>
-                <button type="button" class="city-tab" data-city="Nuweiba" data-i18n="dest.tab_Nuweiba">Nuweiba</button>
-                <button type="button" class="city-tab" data-city="Taba" data-i18n="dest.tab_Taba">Taba</button>
-                <button type="button" class="city-tab" data-city="SaintCatherine" data-i18n="dest.tab_SaintCatherine">Saint Catherine</button>
-                <button type="button" class="city-tab" data-city="Hurghada" data-i18n="dest.tab_Hurghada">Hurghada</button>
-                <button type="button" class="city-tab" data-city="ElGouna" data-i18n="dest.tab_ElGouna">El Gouna</button>
-                <button type="button" class="city-tab" data-city="MarsaAlam" data-i18n="dest.tab_MarsaAlam">Marsa Alam</button>
-                <button type="button" class="city-tab" data-city="SahlHasheesh" data-i18n="dest.tab_SahlHasheesh">Sahl Hasheesh</button>
-                <button type="button" class="city-tab" data-city="Safaga" data-i18n="dest.tab_Safaga">Safaga</button>
-                <button type="button" class="city-tab" data-city="Quseir" data-i18n="dest.tab_Quseir">Quseir</button>
-                <button type="button" class="city-tab" data-city="Fayoum" data-i18n="dest.tab_Fayoum">Fayoum</button>
-                <button type="button" class="city-tab" data-city="MarsaMatrouh" data-i18n="dest.tab_MarsaMatrouh">Marsa Matrouh</button>
-                <button type="button" class="city-tab" data-city="SiwaOasis" data-i18n="dest.tab_SiwaOasis">Siwa Oasis</button>
-                <button type="button" class="city-tab" data-city="PortSaid" data-i18n="dest.tab_PortSaid">Port Said</button>
-                <button type="button" class="city-tab" data-city="Minya" data-i18n="dest.tab_Minya">Minya</button>
-                <button type="button" class="city-tab" data-city="BeniSuef" data-i18n="dest.tab_BeniSuef">Beni Suef</button>
-                <button type="button" class="city-tab" data-city="Sohag" data-i18n="dest.tab_Sohag">Sohag</button>
-                <button type="button" class="city-tab" data-city="Qena" data-i18n="dest.tab_Qena">Qena</button>
-                <button type="button" class="city-tab" data-city="NewVelley" data-i18n="dest.tab_NewVelley">New Velley</button>
-                <button type="button" class="city-tab" data-city="Ismailia" data-i18n="dest.tab_Ismailia">Ismailia</button>
-                <button type="button" class="city-tab" data-city="RasElBar" data-i18n="dest.tab_RasElBar">Ras El Bar</button>
-                <button type="button" class="city-tab" data-city="Damietta" data-i18n="dest.tab_Damietta">Damietta</button>
-                <button type="button" class="city-tab" data-city="Mansoura" data-i18n="dest.tab_Mansoura">Mansoura</button>
-                <button type="button" class="city-tab" data-city="KafrElSheikh" data-i18n="dest.tab_KafrElSheikh">Kafr El Sheikh</button>
-                <button type="button" class="city-tab" data-city="Sharkia" data-i18n="dest.tab_Sharkia">Sharkia</button>
-                <button type="button" class="city-tab" data-city="Suez" data-i18n="dest.tab_Suez">Suez</button>
-                <button type="button" class="city-tab" data-city="NorthSinai" data-i18n="dest.tab_NorthSinai">North Sinai</button>
-                <button type="button" class="city-tab" data-city="Beheira" data-i18n="dest.tab_Beheira">Beheira</button>
-                <button type="button" class="city-tab" data-city="Tanta" data-i18n="dest.tab_Tanta">Tanta</button>
-                <button type="button" class="city-tab" data-city="Monufia" data-i18n="dest.tab_Monufia">Monufia</button>
-                <button type="button" class="city-tab" data-city="Qalyubia" data-i18n="dest.tab_Qalyubia">Qalyubia</button>
-                <button type="button" class="city-tab" data-city="Asyut" data-i18n="dest.tab_Asyut">Asyut</button>
-                
-    
-        
-            </div>
-
-            <div class="city-featured">
-                <img src="images/cairo_city.png" alt="Cairo" id="cityFeaturedImg" loading="lazy" />
-                <div class="city-featured-info">
-                    <div class="city-featured-name" id="cityFeaturedName">Cairo</div>
-                    <p class="city-featured-desc" id="cityFeaturedDesc">
-                        The City of a Thousand Minarets — Cairo blends ancient grandeur with modern vitality. Home to
-                        the legendary Sphinx and the last remaining Wonder of the Ancient World.
-                    </p>
-                    <a href="tour-detail.html?place=cairo" id="cityExploreLink" class="btn btn-primary">
-                        <i class="fa-solid fa-arrow-right"></i> <span data-i18n="dest.explore_btn">Explore Now</span>
-                    </a>
-                </div>
-            </div>
-
-        
-
-<div class="city-thumb-row" id="thumbsContainer">
-    </div>
-
-
-
-
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="dest.cities_badge"
+        >
+          Explore Popular Cities
         </div>
+        <h2
+          class="section-title"
+          style="margin-bottom: 28px"
+          data-i18n="dest.cities_title"
+        >
+          Discover Egypt City by City
+        </h2>
+        <div class="city-tabs">
+          <button
+            type="button"
+            class="city-tab active"
+            data-city="cairo"
+            data-i18n="dest.tab_cairo"
+          >
+            Cairo
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Giza"
+            data-i18n="dest.tab_Giza"
+          >
+            Giza
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Luxor"
+            data-i18n="dest.tab_Luxor"
+          >
+            Luxor
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Aswan"
+            data-i18n="dest.tab_Aswan"
+          >
+            Aswan
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Alexandria"
+            data-i18n="dest.tab_Alexandria"
+          >
+            Alexandria
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="SharmElSheikh"
+            data-i18n="dest.tab_SharmElSheikh"
+          >
+            Sharm El Sheikh
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Dahab"
+            data-i18n="dest.tab_Dahab"
+          >
+            Dahab
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Nuweiba"
+            data-i18n="dest.tab_Nuweiba"
+          >
+            Nuweiba
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Taba"
+            data-i18n="dest.tab_Taba"
+          >
+            Taba
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="SaintCatherine"
+            data-i18n="dest.tab_SaintCatherine"
+          >
+            Saint Catherine
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Hurghada"
+            data-i18n="dest.tab_Hurghada"
+          >
+            Hurghada
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="ElGouna"
+            data-i18n="dest.tab_ElGouna"
+          >
+            El Gouna
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="MarsaAlam"
+            data-i18n="dest.tab_MarsaAlam"
+          >
+            Marsa Alam
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="SahlHasheesh"
+            data-i18n="dest.tab_SahlHasheesh"
+          >
+            Sahl Hasheesh
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Safaga"
+            data-i18n="dest.tab_Safaga"
+          >
+            Safaga
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Quseir"
+            data-i18n="dest.tab_Quseir"
+          >
+            Quseir
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Fayoum"
+            data-i18n="dest.tab_Fayoum"
+          >
+            Fayoum
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="MarsaMatrouh"
+            data-i18n="dest.tab_MarsaMatrouh"
+          >
+            Marsa Matrouh
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="SiwaOasis"
+            data-i18n="dest.tab_SiwaOasis"
+          >
+            Siwa Oasis
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="PortSaid"
+            data-i18n="dest.tab_PortSaid"
+          >
+            Port Said
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Minya"
+            data-i18n="dest.tab_Minya"
+          >
+            Minya
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="BeniSuef"
+            data-i18n="dest.tab_BeniSuef"
+          >
+            Beni Suef
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Sohag"
+            data-i18n="dest.tab_Sohag"
+          >
+            Sohag
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Qena"
+            data-i18n="dest.tab_Qena"
+          >
+            Qena
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="NewVelley"
+            data-i18n="dest.tab_NewVelley"
+          >
+            New Velley
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Ismailia"
+            data-i18n="dest.tab_Ismailia"
+          >
+            Ismailia
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="RasElBar"
+            data-i18n="dest.tab_RasElBar"
+          >
+            Ras El Bar
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Damietta"
+            data-i18n="dest.tab_Damietta"
+          >
+            Damietta
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Mansoura"
+            data-i18n="dest.tab_Mansoura"
+          >
+            Mansoura
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="KafrElSheikh"
+            data-i18n="dest.tab_KafrElSheikh"
+          >
+            Kafr El Sheikh
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Sharkia"
+            data-i18n="dest.tab_Sharkia"
+          >
+            Sharkia
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Suez"
+            data-i18n="dest.tab_Suez"
+          >
+            Suez
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="NorthSinai"
+            data-i18n="dest.tab_NorthSinai"
+          >
+            North Sinai
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Beheira"
+            data-i18n="dest.tab_Beheira"
+          >
+            Beheira
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Tanta"
+            data-i18n="dest.tab_Tanta"
+          >
+            Tanta
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Monufia"
+            data-i18n="dest.tab_Monufia"
+          >
+            Monufia
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Qalyubia"
+            data-i18n="dest.tab_Qalyubia"
+          >
+            Qalyubia
+          </button>
+          <button
+            type="button"
+            class="city-tab"
+            data-city="Asyut"
+            data-i18n="dest.tab_Asyut"
+          >
+            Asyut
+          </button>
+        </div>
+
+        <div class="city-featured">
+          <img
+            src="images/cairo_city.png"
+            alt="Cairo"
+            id="cityFeaturedImg"
+            loading="lazy"
+          />
+          <div class="city-featured-info">
+            <div class="city-featured-name" id="cityFeaturedName">Cairo</div>
+            <p class="city-featured-desc" id="cityFeaturedDesc">
+              The City of a Thousand Minarets — Cairo blends ancient grandeur
+              with modern vitality. Home to the legendary Sphinx and the last
+              remaining Wonder of the Ancient World.
+            </p>
+            <a
+              href="tour-detail.html?place=cairo"
+              id="cityExploreLink"
+              class="btn btn-primary"
+            >
+              <i class="fa-solid fa-arrow-right"></i>
+              <span data-i18n="dest.explore_btn">Explore Now</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="city-thumb-row" id="thumbsContainer"></div>
+      </div>
     </section>
 
     <!-- ═══════════════════ TOURISM CATEGORIES ════════ -->
     <section class="tourism-categories">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="dest.categories_badge">Tourism Types</div>
-            <h2 class="section-title" data-i18n="dest.categories_title">Explore by Experience</h2>
-            <p class="section-subtitle" data-i18n="dest.categories_sub">Whatever kind of adventure calls to you — Egypt has it all.</p>
-
-            <div class="categories-grid">
-                <div class="cat-card animate-in">
-                    <img src="images/luxor_temple.png" data-i18n-alt="dest.cat1_t" alt="Cultural & Historical Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat1_t">Cultural &amp; Historical Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat1_s">Walk through millennia of civilization</div>
-                    </div>
-                </div>
-                <div class="cat-card animate-in">
-                    <img src="images/sharm_beach.png" data-i18n-alt="dest.cat2_t" alt="Coastal & Beach Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat2_t">Coastal &amp; Beach Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat2_s">Crystal Red Sea waters await you</div>
-                    </div>
-                </div>
-                <div class="cat-card animate-in">
-                    <img src="images/hero_home.png" data-i18n-alt="dest.cat3_t" alt="Desert & Adventure Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat3_t">Desert &amp; Adventure Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat3_s">Dare the vast Sahara and White Desert</div>
-                    </div>
-                </div>
-                <div class="cat-card animate-in">
-                    <img src="images/cairo_city.png" data-i18n-alt="dest.cat4_t" alt="Religious Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat4_t">Religious Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat4_s">Sacred mosques, churches &amp; monasteries</div>
-                    </div>
-                </div>
-                <div class="cat-card animate-in">
-                    <img src="images/aswan_nile.png" data-i18n-alt="dest.cat5_t" alt="Marine & Diving Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat5_t">Marine &amp; Diving Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat5_s">World-class coral reefs and marine life</div>
-                    </div>
-                </div>
-                <div class="cat-card animate-in">
-                    <img src="images/grand_museum.png" data-i18n-alt="dest.cat6_t" alt="Festival & Event Tourism" loading="lazy" />
-                    <div class="cat-card-overlay">
-                        <div class="cat-card-title" data-i18n="dest.cat6_t">Festival &amp; Event Tourism</div>
-                        <div class="cat-card-sub" data-i18n="dest.cat6_s">Experience Egypt's vibrant celebrations</div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="dest.categories_badge"
+        >
+          Tourism Types
         </div>
+        <h2 class="section-title" data-i18n="dest.categories_title">
+          Explore by Experience
+        </h2>
+        <p class="section-subtitle" data-i18n="dest.categories_sub">
+          Whatever kind of adventure calls to you — Egypt has it all.
+        </p>
+
+        <div class="categories-grid">
+          <div class="cat-card animate-in">
+            <img
+              src="images/luxor_temple.png"
+              data-i18n-alt="dest.cat1_t"
+              alt="Cultural & Historical Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat1_t">
+                Cultural &amp; Historical Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat1_s">
+                Walk through millennia of civilization
+              </div>
+            </div>
+          </div>
+          <div class="cat-card animate-in">
+            <img
+              src="images/sharm_beach.png"
+              data-i18n-alt="dest.cat2_t"
+              alt="Coastal & Beach Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat2_t">
+                Coastal &amp; Beach Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat2_s">
+                Crystal Red Sea waters await you
+              </div>
+            </div>
+          </div>
+          <div class="cat-card animate-in">
+            <img
+              src="images/hero_home.png"
+              data-i18n-alt="dest.cat3_t"
+              alt="Desert & Adventure Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat3_t">
+                Desert &amp; Adventure Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat3_s">
+                Dare the vast Sahara and White Desert
+              </div>
+            </div>
+          </div>
+          <div class="cat-card animate-in">
+            <img
+              src="images/cairo_city.png"
+              data-i18n-alt="dest.cat4_t"
+              alt="Religious Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat4_t">
+                Religious Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat4_s">
+                Sacred mosques, churches &amp; monasteries
+              </div>
+            </div>
+          </div>
+          <div class="cat-card animate-in">
+            <img
+              src="images/aswan_nile.png"
+              data-i18n-alt="dest.cat5_t"
+              alt="Marine & Diving Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat5_t">
+                Marine &amp; Diving Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat5_s">
+                World-class coral reefs and marine life
+              </div>
+            </div>
+          </div>
+          <div class="cat-card animate-in">
+            <img
+              src="images/grand_museum.png"
+              data-i18n-alt="dest.cat6_t"
+              alt="Festival & Event Tourism"
+              loading="lazy"
+            />
+            <div class="cat-card-overlay">
+              <div class="cat-card-title" data-i18n="dest.cat6_t">
+                Festival &amp; Event Tourism
+              </div>
+              <div class="cat-card-sub" data-i18n="dest.cat6_s">
+                Experience Egypt's vibrant celebrations
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ OUR PROCESS ══════════════ -->
     <section class="our-process">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="dest.process_badge">How It Works</div>
-            <h2 class="section-title" data-i18n="dest.process_title">Our Process</h2>
-            <p class="section-subtitle" style="margin: 0 auto 0; text-align:center;" data-i18n="dest.process_sub">Planning your Egypt adventure has
-                never been simpler.</p>
-            <div class="process-steps">
-                <div class="process-step animate-in">
-                    <div class="process-num">1</div>
-                    <h3 data-i18n="dest.process1_h">Choose Destination</h3>
-                    <p data-i18n="dest.process1_p">Browse our curated destinations across Egypt — from ancient ruins to coastal paradises. Filter by
-                        interest, budget, or season.</p>
-                </div>
-                <div class="process-step animate-in">
-                    <div class="process-num">2</div>
-                    <h3 data-i18n="dest.process2_h">Tailor Your Trip</h3>
-                    <p data-i18n="dest.process2_p">Customize your itinerary with our travel experts. Add activities, accommodations, and transfers
-                        that suit your style.</p>
-                </div>
-                <div class="process-step animate-in">
-                    <div class="process-num">3</div>
-                    <h3 data-i18n="dest.process3_h">Pack Your Bags</h3>
-                    <p data-i18n="dest.process3_p">Receive your personalized travel plan and confirmation. All that's left to do is pack and prepare
-                        to be amazed.</p>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="dest.process_badge"
+        >
+          How It Works
         </div>
+        <h2 class="section-title" data-i18n="dest.process_title">
+          Our Process
+        </h2>
+        <p
+          class="section-subtitle"
+          style="margin: 0 auto 0; text-align: center"
+          data-i18n="dest.process_sub"
+        >
+          Planning your Egypt adventure has never been simpler.
+        </p>
+        <div class="process-steps">
+          <div class="process-step animate-in">
+            <div class="process-num">1</div>
+            <h3 data-i18n="dest.process1_h">Choose Destination</h3>
+            <p data-i18n="dest.process1_p">
+              Browse our curated destinations across Egypt — from ancient ruins
+              to coastal paradises. Filter by interest, budget, or season.
+            </p>
+          </div>
+          <div class="process-step animate-in">
+            <div class="process-num">2</div>
+            <h3 data-i18n="dest.process2_h">Tailor Your Trip</h3>
+            <p data-i18n="dest.process2_p">
+              Customize your itinerary with our travel experts. Add activities,
+              accommodations, and transfers that suit your style.
+            </p>
+          </div>
+          <div class="process-step animate-in">
+            <div class="process-num">3</div>
+            <h3 data-i18n="dest.process3_h">Pack Your Bags</h3>
+            <p data-i18n="dest.process3_p">
+              Receive your personalized travel plan and confirmation. All that's
+              left to do is pack and prepare to be amazed.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ CTA BANNER ═══════════════ -->
     <section class="cta-banner">
-        <div class="container">
-            <div class="cta-banner-inner">
-                <a href="https://wa.me/201001234567" class="btn btn-green" id="whatsappCta">
-                    <i class="fab fa-whatsapp" style="font-size:1.1rem;"></i>
-                    <span data-i18n="dest.whatsapp">Contact us on WhatsApp</span>
-                </a>
-                <a href="indexer/ContactUs.html" class="btn btn-secondary" id="signUpBtn">
-                    <span data-i18n="dest.signup_cta">Sign up</span>
-                </a>
-            </div>
+      <div class="container">
+        <div class="cta-banner-inner">
+          <a
+            href="https://wa.me/201001234567"
+            class="btn btn-green"
+            id="whatsappCta"
+          >
+            <i class="fab fa-whatsapp" style="font-size: 1.1rem"></i>
+            <span data-i18n="dest.whatsapp">Contact us on WhatsApp</span>
+          </a>
+          <a
+            href="indexer/ContactUs.html"
+            class="btn btn-secondary"
+            id="signUpBtn"
+          >
+            <span data-i18n="dest.signup_cta">Sign up</span>
+          </a>
         </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ FOOTER ═════════════════════ -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <div class="footer-logo">
-                        <div class="nav-logo-icon">🏛️</div>
-                        <div>
-                            <div class="footer-brand" data-i18n="index.footer_brand">EGYPTia</div>
-                            <div class="footer-tagline" data-i18n="index.footer_tagline">Discover Egypt</div>
-                        </div>
-                    </div>
-                    <p class="footer-desc" data-i18n="dest.footer_desc">Your premier gateway to the wonders of ancient Egypt. We craft unforgettable
-                        journeys through history, culture, and adventure.</p>
-                    <div class="footer-socials">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                    </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">
+              <div class="nav-logo-icon">🏛️</div>
+              <div>
+                <div class="footer-brand" data-i18n="index.footer_brand">
+                  EGYPTia
                 </div>
-                <div>
-                    <div class="footer-heading" data-i18n="footer.contact">Contact Us</div>
-                    <ul class="footer-links">
-                        <li class="footer-contact-item"><span><i
-                                    class="fa-solid fa-envelope"></i></span><span>hello@egyptia.com</span></li>
-                        <li class="footer-contact-item"><span><i class="fa-solid fa-phone"></i></span><span>+20 100 123
-                                4567</span></li>
-                        <li class="footer-contact-item"><span><i
-                                    class="fa-solid fa-location-dot"></i></span><span>Cairo, Egypt</span></li>
-                    </ul>
+                <div class="footer-tagline" data-i18n="index.footer_tagline">
+                  Discover Egypt
                 </div>
-                <div>
-                    <div class="footer-heading" data-i18n="footer.quick">Quick Links</div>
-                    <ul class="footer-links">
-                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-                        <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
-                        <li><a href="tour-detail.html" data-i18n="index.footer_link_gem">Grand Egyptian Museum</a></li>
-                        <li><a href="indexer/AboutUs.html" data-i18n="index.footer_link_about">About Us</a></li>
-                        <li><a href="indexer/ContactUs.html" data-i18n="index.footer_link_contact">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer-subscribe">
-                    <div class="footer-heading" data-i18n="footer.subscribe">Subscribe</div>
-                    <p data-i18n="footer.subscribe_desc">Get the latest travel tips and exclusive offers delivered to your inbox.</p>
-                    <div class="footer-subscribe-form">
-                        <input type="email" data-i18n-placeholder="footer.email_ph" placeholder="Your email address" aria-label="Email for newsletter" />
-                        <button type="button"><i class="fa-solid fa-paper-plane"></i></button>
-                    </div>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer.rights">© 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers worldwide.</p>
+            <p class="footer-desc" data-i18n="dest.footer_desc">
+              Your premier gateway to the wonders of ancient Egypt. We craft
+              unforgettable journeys through history, culture, and adventure.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
             </div>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer.contact">
+              Contact Us
+            </div>
+            <ul class="footer-links">
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-envelope"></i></span
+                ><span>hello@egyptia.com</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-phone"></i></span
+                ><span>+20 100 123 4567</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-location-dot"></i></span
+                ><span>Cairo, Egypt</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer.quick">
+              Quick Links
+            </div>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+              <li>
+                <a href="destinations.html" data-i18n="nav.destinations"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a href="tour-detail.html" data-i18n="index.footer_link_gem"
+                  >Grand Egyptian Museum</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/AboutUs.html"
+                  data-i18n="index.footer_link_about"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/ContactUs.html"
+                  data-i18n="index.footer_link_contact"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-subscribe">
+            <div class="footer-heading" data-i18n="footer.subscribe">
+              Subscribe
+            </div>
+            <p data-i18n="footer.subscribe_desc">
+              Get the latest travel tips and exclusive offers delivered to your
+              inbox.
+            </p>
+            <div class="footer-subscribe-form">
+              <input
+                type="email"
+                data-i18n-placeholder="footer.email_ph"
+                placeholder="Your email address"
+                aria-label="Email for newsletter"
+              />
+              <button type="button">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
         </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer.rights">
+            © 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers
+            worldwide.
+          </p>
+        </div>
+      </div>
     </footer>
 
     <script src="i18n.js"></script>
     <script src="Landing.js"></script>
-</body>
-
+  </body>
 </html>

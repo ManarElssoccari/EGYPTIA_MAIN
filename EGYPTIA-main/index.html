@@ -1,339 +1,547 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EGYPTia – Where Ancient Wonders Meet Unforgettable Adventures</title>
-    <meta name="description"
-        content="Discover Egypt like never before. Explore the pyramids, Nile, ancient temples, vibrant cities, and world-class museums with EGYPTia tours." />
+    <meta
+      name="description"
+      content="Discover Egypt like never before. Explore the pyramids, Nile, ancient temples, vibrant cities, and world-class museums with EGYPTia tours."
+    />
     <link rel="stylesheet" href="landing style.css" />
     <link rel="stylesheet" href="site-responsive.css" />
     <!-- FontAwesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-</head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
 
-<body data-i18n-page-title="index.page_title">
-
+  <body data-i18n-page-title="index.page_title">
     <!-- ═══════════════════ NAVBAR ═══════════════════ -->
     <nav class="navbar" id="navbar">
-        <div class="nav-logo">
-            <img src="images/logo.png" alt="EGYPTia Logo" style="width: 70px; height: 70px; object-fit: contain; margin-right: 10px;" />
-            <div>
-                <div class="nav-logo-text">EGYPTia</div>
-                <span class="nav-logo-sub">Discover Egypt</span>
-            </div>
+      <div class="nav-logo">
+        <img
+          src="images/logo.png"
+          alt="EGYPTia Logo"
+          style="
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            margin-right: 10px;
+          "
+        />
+        <div>
+          <div class="nav-logo-text">EGYPTia</div>
+          <span class="nav-logo-sub">Discover Egypt</span>
         </div>
-        <ul class="nav-links">
-            <li><a href="index.html" class="active" data-i18n="nav.home">Home</a></li>
-            <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
-            <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
-        </ul>
+      </div>
+      <ul class="nav-links">
+        <li>
+          <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        </li>
+        <li>
+          <a href="destinations.html" data-i18n="nav.destinations"
+            >Destinations</a
+          >
+        </li>
+        <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
+      </ul>
 
-        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
-            <div class="lang-switch" role="group" aria-label="Language">
-                <button type="button" class="lang-pill" data-set-lang="en" data-i18n="lang.en">EN</button>
-                <button type="button" class="lang-pill" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
-            </div>
-            <a href="profile.html" class="nav-profile-link" aria-label="My Profile" title="My Profile"
-                style="color:#fff;border-color:#fff;">
-                <i class="fa-solid fa-user"></i>
-            </a>
+      <div
+        class="nav-actions"
+        style="display: flex; align-items: center; gap: 10px"
+      >
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="lang-pill"
+            data-set-lang="en"
+            data-i18n="lang.en"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-pill"
+            data-set-lang="ar"
+            data-i18n="lang.ar"
+          >
+            عربي
+          </button>
         </div>
-        <button type="button" class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false"
-            aria-controls="mobileMenu">
-            <span></span><span></span><span></span>
-        </button>
+        <a
+          href="profile.html"
+          class="nav-profile-link"
+          aria-label="My Profile"
+          title="My Profile"
+          style="color: #fff; border-color: #fff"
+        >
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+      <button
+        type="button"
+        class="nav-hamburger"
+        id="navHamburger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span><span></span><span></span>
+      </button>
     </nav>
-    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Main menu">
-        <a href="index.html" data-i18n="nav.home">Home</a>
-        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
-        <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
-        <a href="profile.html" data-i18n="nav.profile">My profile</a>
+    <div
+      class="mobile-menu"
+      id="mobileMenu"
+      role="navigation"
+      aria-label="Main menu"
+    >
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+      <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
+      <a href="profile.html" data-i18n="nav.profile">My profile</a>
     </div>
 
     <!-- ═══════════════════ HERO ══════════════════════ -->
     <section class="hero" id="home">
-        <div class="hero-bg" style="background-image: url('images/image\ 3.png');"></div>
-        <div class="hero-content">
-            <div class="hero-eyebrow" data-i18n="index.hero_eyebrow">✦ Welcome to Egypt ✦</div>
-            <h1 class="hero-title">
-                <span>EGYP</span>Tia<br>
-                <span style="font-size:0.55em; font-weight:400; letter-spacing:0.04em; font-style:italic;" data-i18n="index.hero_line2">Where ancient
-                    wonders meet unforgettable adventures</span>
-            </h1>
-            <p class="hero-desc" data-i18n="index.hero_desc">
-                Experience the timeless magic of Egypt — from the majestic pyramids and Nile cruises to world-class
-                museums and vibrant culture.
-            </p>
-            <div class="hero-actions">
-                <a href="login.html" class="btn btn-primary">
-                    <i class="fa-solid fa-compass"></i> <span data-i18n="index.btn_explore">Explore More</span>
-                </a>
-                <button id="openVideo" class="btn btn-primary" type="button" data-i18n="index.btn_video">Watch Video</button>
-            </div>
+      <div
+        class="hero-bg"
+        style="background-image: url(&quot;images/image\ 3.png&quot;)"
+      ></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-i18n="index.hero_eyebrow">
+          ✦ Welcome to Egypt ✦
         </div>
+        <h1 class="hero-title">
+          <span>EGYP</span>Tia<br />
+          <span
+            style="
+              font-size: 0.55em;
+              font-weight: 400;
+              letter-spacing: 0.04em;
+              font-style: italic;
+            "
+            data-i18n="index.hero_line2"
+            >Where ancient wonders meet unforgettable adventures</span
+          >
+        </h1>
+        <p class="hero-desc" data-i18n="index.hero_desc">
+          Experience the timeless magic of Egypt — from the majestic pyramids
+          and Nile cruises to world-class museums and vibrant culture.
+        </p>
+        <div class="hero-actions">
+          <a href="login.html" class="btn btn-primary">
+            <i class="fa-solid fa-compass"></i>
+            <span data-i18n="index.btn_explore">Explore More</span>
+          </a>
+          <button
+            id="openVideo"
+            class="btn btn-primary"
+            type="button"
+            data-i18n="index.btn_video"
+          >
+            Watch Video
+          </button>
+        </div>
+      </div>
     </section>
     <div id="videoModal" class="modal">
-    <div class="modal-content">
+      <div class="modal-content">
         <span id="closeModal">&times;</span>
         <video controls width="600">
-            <source src="videos/egypt.mp4" type="video/mp4">
+          <source src="videos/egypt.mp4" type="video/mp4" />
         </video>
+      </div>
     </div>
-</div>
 
     <!-- ═══════════════════ WHY EGYPT ═════════════════ -->
     <section class="why-egypt" id="features">
-        <div class="container ">
-            <div class="why-egypt-header OneOfWhy">
-                <div class="LeftPart">
-
-                <h3 class="mCOLPergandey">Why Egypt .. ?</h3>
-                <h2 class="section-title de-text">A destination where history,beauty, and <br>adventure come together.</h2>
-                <p class="section-subtitle mCOLPergandey ">
-                   Egypt is one of the world's most iconic travel <br/>
-                    destinations, combining ancient civilization, stunning  <br/>
-                     coastlines, and unique cultural experiences. Whatever  <br/>
-                      type of tourism you're looking for, you'll find it here.
-                </p>
-                <img src="./images/image Ma1.png" alt="MaPhoto">
-
-                </div>
-                <div class="RightPart">
-<img src="./images/image Ma2.png" alt="Ma2">
-
-                </div>
-
-            </div>
-
-            <div class="why-egypt-grid">
-                <div class="feature-card animate-in">
-                    <img class="feature-card-img" src="images/sharm_beach.png" alt="Stunning Nature" />
-                    <div class="feature-card-body">
-                        <h3>Stunning Nature</h3>
-                        <p>From the golden Sahara dunes and oases to the crystal-clear coral reefs of the Red Sea —
-                            Egypt's natural beauty is breathtaking.</p>
-
-                    </div>
-                </div>
-                <div class="feature-card animate-in">
-                    <img class="feature-card-img" src="images/luxor_temple.png" alt="Ancient Civilization" />
-                    <div class="feature-card-body">
-                        <h3>Ancient Civilization</h3>
-                        <p>Walk through thousands of years of history — pharaohs, hieroglyphs, monumental temples, and
-                            the world's greatest treasures await.</p>
-                    </div>
-                </div>
-                <div class="feature-card animate-in">
-                    <img class="feature-card-img" src="images/cairo_city.png" alt="Rich Culture" />
-                    <div class="feature-card-body">
-                        <h3>Rich Culture</h3>
-                        <p>Experience vibrant bazaars, mesmerizing music, colorful festivals, and the legendary
-                            hospitality of the Egyptian people.</p>
-                    </div>
-                </div>
-                <div class="feature-card animate-in">
-                    <img class="feature-card-img" src="images/aswan_nile.png" alt="Authentic Cuisine" />
-                    <div class="feature-card-body">
-                        <h3>Authentic Cuisine</h3>
-                        <p>From street-food classics like koshari and ta'meya to slow-cooked Nubian feasts along the
-                            Nile — Egyptian food is a culinary adventure.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="why-egypt-header OneOfWhy">
+          <div class="LeftPart">
+            <h3 class="mCOLPergandey">Why Egypt .. ?</h3>
+            <h2 class="section-title de-text">
+              A destination where history,beauty, and <br />adventure come
+              together.
+            </h2>
+            <p class="section-subtitle mCOLPergandey">
+              Egypt is one of the world's most iconic travel <br />
+              destinations, combining ancient civilization, stunning <br />
+              coastlines, and unique cultural experiences. Whatever <br />
+              type of tourism you're looking for, you'll find it here.
+            </p>
+            <img src="./images/image Ma1.png" alt="MaPhoto" />
+          </div>
+          <div class="RightPart">
+            <img src="./images/image Ma2.png" alt="Ma2" />
+          </div>
         </div>
-    </section>
 
+        <div class="why-egypt-grid">
+          <div class="feature-card animate-in">
+            <img
+              class="feature-card-img"
+              src="images/sharm_beach.png"
+              alt="Stunning Nature"
+            />
+            <div class="feature-card-body">
+              <h3>Stunning Nature</h3>
+              <p>
+                From the golden Sahara dunes and oases to the crystal-clear
+                coral reefs of the Red Sea — Egypt's natural beauty is
+                breathtaking.
+              </p>
+            </div>
+          </div>
+          <div class="feature-card animate-in">
+            <img
+              class="feature-card-img"
+              src="images/luxor_temple.png"
+              alt="Ancient Civilization"
+            />
+            <div class="feature-card-body">
+              <h3>Ancient Civilization</h3>
+              <p>
+                Walk through thousands of years of history — pharaohs,
+                hieroglyphs, monumental temples, and the world's greatest
+                treasures await.
+              </p>
+            </div>
+          </div>
+          <div class="feature-card animate-in">
+            <img
+              class="feature-card-img"
+              src="images/cairo_city.png"
+              alt="Rich Culture"
+            />
+            <div class="feature-card-body">
+              <h3>Rich Culture</h3>
+              <p>
+                Experience vibrant bazaars, mesmerizing music, colorful
+                festivals, and the legendary hospitality of the Egyptian people.
+              </p>
+            </div>
+          </div>
+          <div class="feature-card animate-in">
+            <img
+              class="feature-card-img"
+              src="images/aswan_nile.png"
+              alt="Authentic Cuisine"
+            />
+            <div class="feature-card-body">
+              <h3>Authentic Cuisine</h3>
+              <p>
+                From street-food classics like koshari and ta'meya to
+                slow-cooked Nubian feasts along the Nile — Egyptian food is a
+                culinary adventure.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ═══════════════════ DISCOVERY ═════════════════ -->
     <section class="discovery">
-        <div class="container">
-            <div class="discovery-inner">
-                <div class="discovery-img-wrap animate-in">
-                    <img src="images/luxor_temple.png" alt="Discover Egypt" loading="lazy" />
-                </div>
-                <div class="discovery-content animate-in">
-                    <div class="label" data-i18n="index.disc_label">✦ Discover Egypt</div>
-                    <h2 class="section-title" data-i18n="index.disc_title">Explore the treasures of an ancient land</h2>
-                    <p data-i18n="index.disc_p">
-                        Egypt is more than a destination — it's a journey through time. Whether you're standing before
-                        the Great Pyramid,
-                        floating down the Nile on a felucca, or diving into the vibrant coral reefs of the Red Sea,
-                        every moment here becomes an unforgettable story.
-                    </p>
-                    <div class="discovery-features">
-                        <div class="disc-feature">
-                            <div class="disc-feature-icon"><i class="fa-solid fa-monument"></i></div>
-                            <span data-i18n="index.df_monuments">Ancient Monuments</span>
-                        </div>
-                        <div class="disc-feature">
-                            <div class="disc-feature-icon"><i class="fa-solid fa-water"></i></div>
-                            <span data-i18n="index.df_nile">Nile Cruise</span>
-                        </div>
-                        <div class="disc-feature">
-                            <div class="disc-feature-icon"><i class="fa-solid fa-fish"></i></div>
-                            <span data-i18n="index.df_diving">Diving & Snorkeling</span>
-                        </div>
-                        <div class="disc-feature">
-                            <div class="disc-feature-icon"><i class="fa-solid fa-utensils"></i></div>
-                            <span data-i18n="index.df_food">Local Cuisine</span>
-                        </div>
-                    </div>
-                    <a href="destinations.html" class="btn btn-primary">
-                        <i class="fa-solid fa-arrow-right"></i> <span data-i18n="index.disc_btn">Start Exploring</span>
-                    </a>
-                </div>
+      <div class="container">
+        <div class="discovery-inner">
+          <div class="discovery-img-wrap animate-in">
+            <img
+              src="images/luxor_temple.png"
+              alt="Discover Egypt"
+              loading="lazy"
+            />
+          </div>
+          <div class="discovery-content animate-in">
+            <div class="label" data-i18n="index.disc_label">
+              ✦ Discover Egypt
             </div>
+            <h2 class="section-title" data-i18n="index.disc_title">
+              Explore the treasures of an ancient land
+            </h2>
+            <p data-i18n="index.disc_p">
+              Egypt is more than a destination — it's a journey through time.
+              Whether you're standing before the Great Pyramid, floating down
+              the Nile on a felucca, or diving into the vibrant coral reefs of
+              the Red Sea, every moment here becomes an unforgettable story.
+            </p>
+            <div class="discovery-features">
+              <div class="disc-feature">
+                <div class="disc-feature-icon">
+                  <i class="fa-solid fa-monument"></i>
+                </div>
+                <span data-i18n="index.df_monuments">Ancient Monuments</span>
+              </div>
+              <div class="disc-feature">
+                <div class="disc-feature-icon">
+                  <i class="fa-solid fa-water"></i>
+                </div>
+                <span data-i18n="index.df_nile">Nile Cruise</span>
+              </div>
+              <div class="disc-feature">
+                <div class="disc-feature-icon">
+                  <i class="fa-solid fa-fish"></i>
+                </div>
+                <span data-i18n="index.df_diving">Diving & Snorkeling</span>
+              </div>
+              <div class="disc-feature">
+                <div class="disc-feature-icon">
+                  <i class="fa-solid fa-utensils"></i>
+                </div>
+                <span data-i18n="index.df_food">Local Cuisine</span>
+              </div>
+            </div>
+            <a href="destinations.html" class="btn btn-primary">
+              <i class="fa-solid fa-arrow-right"></i>
+              <span data-i18n="index.disc_btn">Start Exploring</span>
+            </a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ JOURNEY BANNER ════════════ -->
     <section class="journey-banner">
-        <div class="container">
-            <div class="journey-label" data-i18n="index.journey_label">✦ Your Journey Starts Here ✦</div>
-            <h2 class="journey-title" data-i18n="index.journey_title">Discover Egypt like never before</h2>
-            <p class="journey-sub" data-i18n="index.journey_sub">Find your perfect escape — from desert adventures to coastal retreats.</p>
-            <a href="destinations.html" class="btn btn-primary">
-                <i class="fa-solid fa-compass"></i> <span data-i18n="index.journey_btn">Plan Your Journey</span>
-            </a>
+      <div class="container">
+        <div class="journey-label" data-i18n="index.journey_label">
+          ✦ Your Journey Starts Here ✦
         </div>
+        <h2 class="journey-title" data-i18n="index.journey_title">
+          Discover Egypt like never before
+        </h2>
+        <p class="journey-sub" data-i18n="index.journey_sub">
+          Find your perfect escape — from desert adventures to coastal retreats.
+        </p>
+        <a href="destinations.html" class="btn btn-primary">
+          <i class="fa-solid fa-compass"></i>
+          <span data-i18n="index.journey_btn">Plan Your Journey</span>
+        </a>
+      </div>
     </section>
 
     <!-- ═══════════════════ TOP DESTINATIONS ══════════ -->
     <section class="top-destinations">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="index.td_badge">Top Destinations</div>
-            <h2 class="section-title" data-i18n="index.td_title">Explore Egypt's Iconic Cities</h2>
-            <p class="section-subtitle" data-i18n="index.td_sub">From the bustling capital to serene coastal getaways — find your perfect
-                Egyptian destination.</p>
-            <div class="destinations-grid">
-                <div class="dest-card animate-in">
-                    <img src="images/cairo_city.png" alt="Cairo" loading="lazy" />
-                    <div class="dest-card-overlay">
-                        <div class="dest-card-title" data-i18n="index.dest_cairo_t">Cairo</div>
-                        <div class="dest-card-sub" data-i18n="index.dest_cairo_s">Thriving Historical Heart</div>
-                        <div class="dest-card-stars stars">★★★★★</div>
-                    </div>
-                </div>
-                <div class="dest-card animate-in">
-                    <img src="images/luxor_temple.png" alt="Luxor" loading="lazy" />
-                    <div class="dest-card-overlay">
-                        <div class="dest-card-title" data-i18n="index.dest_luxor_t">Luxor</div>
-                        <div class="dest-card-sub" data-i18n="index.dest_luxor_s">Open Air Museum of the World</div>
-                        <div class="dest-card-stars stars">★★★★★</div>
-                    </div>
-                </div>
-                <div class="dest-card animate-in">
-                    <img src="images/aswan_nile.png" alt="Aswan" loading="lazy" />
-                    <div class="dest-card-overlay">
-                        <div class="dest-card-title" data-i18n="index.dest_aswan_t">Aswan</div>
-                        <div class="dest-card-sub" data-i18n="index.dest_aswan_s">Egypt's peaceful Nile attraction</div>
-                        <div class="dest-card-stars stars">★★★★☆</div>
-                    </div>
-                </div>
-                <div class="dest-card animate-in">
-                    <img src="images/sharm_beach.png" alt="Sharm El Sheikh" loading="lazy" />
-                    <div class="dest-card-overlay">
-                        <div class="dest-card-title" data-i18n="index.dest_sharm_t">Sharm El Sheikh</div>
-                        <div class="dest-card-sub" data-i18n="index.dest_sharm_s">Red Sea's dazzling destination</div>
-                        <div class="dest-card-stars stars">★★★★★</div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="index.td_badge"
+        >
+          Top Destinations
         </div>
+        <h2 class="section-title" data-i18n="index.td_title">
+          Explore Egypt's Iconic Cities
+        </h2>
+        <p class="section-subtitle" data-i18n="index.td_sub">
+          From the bustling capital to serene coastal getaways — find your
+          perfect Egyptian destination.
+        </p>
+        <div class="destinations-grid">
+          <div class="dest-card animate-in">
+            <img src="images/cairo_city.png" alt="Cairo" loading="lazy" />
+            <div class="dest-card-overlay">
+              <div class="dest-card-title" data-i18n="index.dest_cairo_t">
+                Cairo
+              </div>
+              <div class="dest-card-sub" data-i18n="index.dest_cairo_s">
+                Thriving Historical Heart
+              </div>
+              <div class="dest-card-stars stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="dest-card animate-in">
+            <img src="images/luxor_temple.png" alt="Luxor" loading="lazy" />
+            <div class="dest-card-overlay">
+              <div class="dest-card-title" data-i18n="index.dest_luxor_t">
+                Luxor
+              </div>
+              <div class="dest-card-sub" data-i18n="index.dest_luxor_s">
+                Open Air Museum of the World
+              </div>
+              <div class="dest-card-stars stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="dest-card animate-in">
+            <img src="images/aswan_nile.png" alt="Aswan" loading="lazy" />
+            <div class="dest-card-overlay">
+              <div class="dest-card-title" data-i18n="index.dest_aswan_t">
+                Aswan
+              </div>
+              <div class="dest-card-sub" data-i18n="index.dest_aswan_s">
+                Egypt's peaceful Nile attraction
+              </div>
+              <div class="dest-card-stars stars">★★★★☆</div>
+            </div>
+          </div>
+          <div class="dest-card animate-in">
+            <img
+              src="images/sharm_beach.png"
+              alt="Sharm El Sheikh"
+              loading="lazy"
+            />
+            <div class="dest-card-overlay">
+              <div class="dest-card-title" data-i18n="index.dest_sharm_t">
+                Sharm El Sheikh
+              </div>
+              <div class="dest-card-sub" data-i18n="index.dest_sharm_s">
+                Red Sea's dazzling destination
+              </div>
+              <div class="dest-card-stars stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ MUSEUM PROMO ═══════════════ -->
     <section class="museum-promo animate-in">
-        <div class="museum-promo-text">
-            <div class="museum-promo-eyebrow" data-i18n="index.museum_eyebrow">✦ F I N A L L Y ✦</div>
-            <h2 class="museum-promo-title" data-i18n-html="index.museum_title_html">GRAND<br>EGYPTIAN<br>MUSEUM</h2>
-            <p class="museum-promo-desc" data-i18n="index.museum_desc">
-                The largest archaeological museum in the world — housing over 100,000 artifacts
-                including the complete treasures of Tutankhamun. An experience beyond imagination.
-            </p>
-            <a href="tour-detail.html" class="btn btn-primary">
-                <i class="fa-solid fa-ticket"></i> <span data-i18n="index.museum_btn">Discover More</span>
-            </a>
+      <div class="museum-promo-text">
+        <div class="museum-promo-eyebrow" data-i18n="index.museum_eyebrow">
+          ✦ F I N A L L Y ✦
         </div>
-        <div class="museum-promo-img">
-            <img src="images/grand_museum.png" alt="Grand Egyptian Museum" loading="lazy" />
-        </div>
+        <h2 class="museum-promo-title" data-i18n-html="index.museum_title_html">
+          GRAND<br />EGYPTIAN<br />MUSEUM
+        </h2>
+        <p class="museum-promo-desc" data-i18n="index.museum_desc">
+          The largest archaeological museum in the world — housing over 100,000
+          artifacts including the complete treasures of Tutankhamun. An
+          experience beyond imagination.
+        </p>
+        <a href="tour-detail.html" class="btn btn-primary">
+          <i class="fa-solid fa-ticket"></i>
+          <span data-i18n="index.museum_btn">Discover More</span>
+        </a>
+      </div>
+      <div class="museum-promo-img">
+        <img
+          src="images/grand_museum.png"
+          alt="Grand Egyptian Museum"
+          loading="lazy"
+        />
+      </div>
     </section>
 
     <!-- ═══════════════════ FOOTER ═════════════════════ -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <!-- Brand -->
-                <div>
-                    <div class="footer-logo">
-                        <div class="nav-logo-icon">🏛️</div>
-                        <div>
-                            <div class="footer-brand" data-i18n="index.footer_brand">EGYPTia</div>
-                            <div class="footer-tagline" data-i18n="index.footer_tagline">Discover Egypt</div>
-                        </div>
-                    </div>
-                    <p class="footer-desc" data-i18n="index.footer_desc">
-                        Your premier gateway to the wonders of ancient Egypt. We craft unforgettable journeys through
-                        history, culture, and adventure.
-                    </p>
-                    <div class="footer-socials">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                    </div>
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div>
+            <div class="footer-logo">
+              <div class="nav-logo-icon">🏛️</div>
+              <div>
+                <div class="footer-brand" data-i18n="index.footer_brand">
+                  EGYPTia
                 </div>
-                <!-- Contact -->
-                <div>
-                    <div class="footer-heading" data-i18n="index.footer_contact_h">Contact Us</div>
-                    <ul class="footer-links">
-                        <li class="footer-contact-item">
-                            <span><i class="fa-solid fa-envelope"></i></span>
-                            <span>hello@egyptia.com</span>
-                        </li>
-                        <li class="footer-contact-item">
-                            <span><i class="fa-solid fa-phone"></i></span>
-                            <span>+20 100 123 4567</span>
-                        </li>
-                        <li class="footer-contact-item">
-                            <span><i class="fa-solid fa-location-dot"></i></span>
-                            <span>Cairo, Egypt</span>
-                        </li>
-                    </ul>
+                <div class="footer-tagline" data-i18n="index.footer_tagline">
+                  Discover Egypt
                 </div>
-                <!-- Quick Links -->
-                <div>
-                    <div class="footer-heading" data-i18n="footer.quick">Quick Links</div>
-                    <ul class="footer-links">
-                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-                        <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
-                        <li><a href="tour-detail.html" data-i18n="index.footer_link_gem">Grand Egyptian Museum</a></li>
-                        <li><a href="indexer/AboutUs.html" data-i18n="index.footer_link_about">About Us</a></li>
-                        <li><a href="indexer/ContactUs.html" data-i18n="index.footer_link_contact">Contact Us</a></li>
-                    </ul>
-                </div>
-                <!-- Subscribe -->
-                <div class="footer-subscribe">
-                    <div class="footer-heading" data-i18n="footer.subscribe">Subscribe</div>
-                    <p data-i18n="footer.subscribe_desc">Get the latest travel tips and exclusive offers delivered straight to your inbox.</p>
-                    <div class="footer-subscribe-form">
-                        <input type="email" data-i18n-placeholder="footer.email_ph" placeholder="Your email address" aria-label="Email for newsletter" />
-                        <button type="button"><i class="fa-solid fa-paper-plane"></i></button>
-                    </div>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer.rights">© 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers worldwide.</p>
+            <p class="footer-desc" data-i18n="index.footer_desc">
+              Your premier gateway to the wonders of ancient Egypt. We craft
+              unforgettable journeys through history, culture, and adventure.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
             </div>
+          </div>
+          <!-- Contact -->
+          <div>
+            <div class="footer-heading" data-i18n="index.footer_contact_h">
+              Contact Us
+            </div>
+            <ul class="footer-links">
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-envelope"></i></span>
+                <span>hello@egyptia.com</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-phone"></i></span>
+                <span>+20 100 123 4567</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-location-dot"></i></span>
+                <span>Cairo, Egypt</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Quick Links -->
+          <div>
+            <div class="footer-heading" data-i18n="footer.quick">
+              Quick Links
+            </div>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+              <li>
+                <a href="destinations.html" data-i18n="nav.destinations"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a href="tour-detail.html" data-i18n="index.footer_link_gem"
+                  >Grand Egyptian Museum</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/AboutUs.html"
+                  data-i18n="index.footer_link_about"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/ContactUs.html"
+                  data-i18n="index.footer_link_contact"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Subscribe -->
+          <div class="footer-subscribe">
+            <div class="footer-heading" data-i18n="footer.subscribe">
+              Subscribe
+            </div>
+            <p data-i18n="footer.subscribe_desc">
+              Get the latest travel tips and exclusive offers delivered straight
+              to your inbox.
+            </p>
+            <div class="footer-subscribe-form">
+              <input
+                type="email"
+                data-i18n-placeholder="footer.email_ph"
+                placeholder="Your email address"
+                aria-label="Email for newsletter"
+              />
+              <button type="button">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
         </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer.rights">
+            © 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers
+            worldwide.
+          </p>
+        </div>
+      </div>
     </footer>
 
     <script src="i18n.js"></script>
     <script src="Landing.js"></script>
-</body>
-
+  </body>
 </html>

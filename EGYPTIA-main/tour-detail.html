@@ -1,489 +1,959 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Grand Egyptian Museum – EGYPTia | Book Your Visit</title>
-    <meta name="description"
-        content="Visit the Grand Egyptian Museum — the world's largest archaeological museum housing over 100,000 artifacts including Tutankhamun's complete treasures. Book your ticket now." />
+    <meta
+      name="description"
+      content="Visit the Grand Egyptian Museum — the world's largest archaeological museum housing over 100,000 artifacts including Tutankhamun's complete treasures. Book your ticket now."
+    />
     <link rel="stylesheet" href="landing style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="payment.css" />
     <link rel="stylesheet" href="site-responsive.css" />
-</head>
+  </head>
 
-<body>
-
+  <body>
     <!-- ═══════════════════ NAVBAR ═══════════════════ -->
     <nav class="navbar" id="navbar">
-        <div class="nav-logo">
-            <img src="images/logo.png" alt="EGYPTia Logo" style="width: 70px; height: 70px; object-fit: contain; margin-right: 10px;" />
-            <div>
-                <div class="nav-logo-text" data-i18n="index.footer_brand">EGYPTia</div>
-                <span class="nav-logo-sub" data-i18n="index.footer_tagline">Discover Egypt</span>
-            </div>
+      <div class="nav-logo">
+        <img
+          src="images/logo.png"
+          alt="EGYPTia Logo"
+          style="
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            margin-right: 10px;
+          "
+        />
+        <div>
+          <div class="nav-logo-text" data-i18n="index.footer_brand">
+            EGYPTia
+          </div>
+          <span class="nav-logo-sub" data-i18n="index.footer_tagline"
+            >Discover Egypt</span
+          >
         </div>
-        <ul class="nav-links">
-            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-            <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
-            <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
-        </ul>
-        <div class="nav-actions" style="display:flex;align-items:center;gap:10px;">
-            <div class="lang-switch" role="group" aria-label="Language">
-                <button type="button" class="lang-pill lang-pill--light" data-set-lang="en" data-i18n="lang.en">EN</button>
-                <button type="button" class="lang-pill lang-pill--light" data-set-lang="ar" data-i18n="lang.ar">عربي</button>
-            </div>
-            <a href="profile.html" class="nav-profile-link" data-i18n-aria-label="nav.profile" data-i18n-title="nav.profile" aria-label="My Profile" title="My Profile"
-                style="color:#fff;border-color:#fff;">
-                <i class="fa-solid fa-user"></i>
-            </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li>
+          <a href="destinations.html" data-i18n="nav.destinations"
+            >Destinations</a
+          >
+        </li>
+        <li><a href="tour-detail.html" data-i18n="nav.about">About Us</a></li>
+      </ul>
+      <div
+        class="nav-actions"
+        style="display: flex; align-items: center; gap: 10px"
+      >
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="lang-pill lang-pill--light"
+            data-set-lang="en"
+            data-i18n="lang.en"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-pill lang-pill--light"
+            data-set-lang="ar"
+            data-i18n="lang.ar"
+          >
+            عربي
+          </button>
         </div>
-        <button type="button" class="nav-hamburger" id="navHamburger" data-i18n-aria-label="nav.open_menu" aria-label="Open menu" aria-expanded="false"
-            aria-controls="mobileMenu">
-            <span></span><span></span><span></span>
-        </button>
+        <a
+          href="profile.html"
+          class="nav-profile-link"
+          data-i18n-aria-label="nav.profile"
+          data-i18n-title="nav.profile"
+          aria-label="My Profile"
+          title="My Profile"
+          style="color: #fff; border-color: #fff"
+        >
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+      <button
+        type="button"
+        class="nav-hamburger"
+        id="navHamburger"
+        data-i18n-aria-label="nav.open_menu"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span><span></span><span></span>
+      </button>
     </nav>
-    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Main menu">
-        <a href="index.html" data-i18n="nav.home">Home</a>
-        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
-        <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
-        <a href="profile.html" data-i18n="nav.profile">My profile</a>
+    <div
+      class="mobile-menu"
+      id="mobileMenu"
+      role="navigation"
+      aria-label="Main menu"
+    >
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+      <a href="tour-detail.html" data-i18n="nav.about">About Us</a>
+      <a href="profile.html" data-i18n="nav.profile">My profile</a>
     </div>
 
     <!-- ═══════════════════ DETAIL HERO ═══════════════ -->
     <section class="detail-hero" id="top">
-        <div class="hero-bg" style="background-image: url('images/grand_museum.png');"></div>
-        <div class="detail-hero-content">
-            <div class="container">
-                <span class="detail-hero-tag">✦ Cairo, Egypt</span>
-                <h1 class="detail-hero-title">The Grand Egyptian Museum</h1>
-                <div class="detail-hero-meta">
-                    <div class="detail-hero-rating">
-                        <span class="stars">★★★★★</span>
-                        <span data-i18n="tour.hero_reviews">4.9 (2,847 reviews)</span>
-                    </div>
-                </div>
-             
+      <div
+        class="hero-bg"
+        style="background-image: url(&quot;images/grand_museum.png&quot;)"
+      ></div>
+      <div class="detail-hero-content">
+        <div class="container">
+          <span class="detail-hero-tag">✦ Cairo, Egypt</span>
+          <h1 class="detail-hero-title">The Grand Egyptian Museum</h1>
+          <div class="detail-hero-meta">
+            <div class="detail-hero-rating">
+              <span class="stars">★★★★★</span>
+              <span data-i18n="tour.hero_reviews">4.9 (2,847 reviews)</span>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ DETAIL BODY ═══════════════ -->
     <section class="detail-body">
-        <div class="container">
-            <div class="detail-layout">
+      <div class="container">
+        <div class="detail-layout">
+          <!-- Left: Content -->
+          <div class="detail-content">
+            <!-- Description -->
+            <section id="description">
+              <h2 class="detail-section-title" data-i18n="tour.desc_title">
+                Description
+              </h2>
+              <p data-i18n="tour.desc_p1">
+                The Grand Egyptian Museum (GEM) is a world-class archaeological
+                museum located near the iconic Giza Pyramids in Cairo, Egypt. It
+                is the largest museum in the world dedicated to a single
+                civilization's archaeological heritage, housing over 100,000
+                artifacts spanning Egypt's entire ancient history — from
+                prehistoric times through the Greco-Roman period.
+              </p>
+              <p style="margin-top: 14px" data-i18n="tour.desc_p2">
+                Among the museum's crown jewels is the complete, unrivalled
+                collection of Tutankhamun's treasures — over 5,000 objects
+                including the legendary golden death mask, the ceremonial
+                throne, and elaborate jewelry. For any lover of history,
+                culture, and art, a visit to the Grand Egyptian Museum is an
+                absolute must. Prepare to be transported thousands of years back
+                in time.
+              </p>
+            </section>
 
-                <!-- Left: Content -->
-                <div class="detail-content">
+            <!-- Activity -->
+            <section id="activity">
+              <h2 class="detail-section-title" data-i18n="tour.activity_title">
+                Activity
+              </h2>
+              <p
+                style="font-weight: 600; margin-bottom: 12px"
+                data-i18n="tour.activity_lead"
+              >
+                What You'll Do:
+              </p>
+              <ul class="detail-list">
+                <li data-i18n="tour.act_1">
+                  Explore the Tutankhamun collection spanning over 5,000 royal
+                  artifacts
+                </li>
+                <li data-i18n="tour.act_2">
+                  Marvel at the Grand Staircase featuring a colossal Ramesses II
+                  statue
+                </li>
+                <li data-i18n="tour.act_3">
+                  Photograph stunning replicas and original ancient Egyptian
+                  masterpieces
+                </li>
+                <li data-i18n="tour.act_4">
+                  Join an expert Egyptologist for a guided highlights tour
+                </li>
+                <li data-i18n="tour.act_5">
+                  Visit the Children's Museum &amp; Interactive Discovery Zones
+                </li>
+                <li data-i18n="tour.act_6">
+                  Dine at the museum's panoramic café overlooking the Giza
+                  Pyramids
+                </li>
+              </ul>
+            </section>
 
-                    <!-- Description -->
-                    <section id="description">
-                        <h2 class="detail-section-title" data-i18n="tour.desc_title">Description</h2>
-                        <p data-i18n="tour.desc_p1">
-                            The Grand Egyptian Museum (GEM) is a world-class archaeological museum located near the
-                            iconic Giza Pyramids in Cairo, Egypt.
-                            It is the largest museum in the world dedicated to a single civilization's archaeological
-                            heritage, housing over 100,000 artifacts
-                            spanning Egypt's entire ancient history — from prehistoric times through the Greco-Roman
-                            period.
-                        </p>
-                        <p style="margin-top:14px;" data-i18n="tour.desc_p2">
-                            Among the museum's crown jewels is the complete, unrivalled collection of Tutankhamun's
-                            treasures — over 5,000 objects
-                            including the legendary golden death mask, the ceremonial throne, and elaborate jewelry. For
-                            any lover of history, culture,
-                            and art, a visit to the Grand Egyptian Museum is an absolute must. Prepare to be transported
-                            thousands of years back in time.
-                        </p>
-                    </section>
+            <!-- Safety -->
+            <section id="safety">
+              <h2 class="detail-section-title" data-i18n="tour.safety_title">
+                Safety
+              </h2>
+              <p
+                style="font-weight: 600; margin-bottom: 12px"
+                data-i18n="tour.safety_lead"
+              >
+                Health &amp; Safety Measures:
+              </p>
+              <ul class="detail-list">
+                <li data-i18n="tour.safe_1">
+                  All visitors must pass through security screening upon entry
+                </li>
+                <li data-i18n="tour.safe_2">
+                  Photography allowed in most public halls — flash restricted
+                  near artifacts
+                </li>
+                <li data-i18n="tour.safe_3">
+                  Professional licensed Egyptologist guides available on request
+                </li>
+                <li data-i18n="tour.safe_4">
+                  First-aid station and medical team on site at all times
+                </li>
+                <li data-i18n="tour.safe_5">
+                  Emergency exit routes clearly marked throughout all galleries
+                </li>
+                <li data-i18n="tour.safe_6">
+                  Fully air-conditioned galleries for visitor comfort year-round
+                </li>
+              </ul>
+            </section>
 
-                    <!-- Activity -->
-                    <section id="activity">
-                        <h2 class="detail-section-title" data-i18n="tour.activity_title">Activity</h2>
-                        <p style="font-weight:600; margin-bottom:12px;" data-i18n="tour.activity_lead">What You'll Do:</p>
-                        <ul class="detail-list">
-                            <li data-i18n="tour.act_1">Explore the Tutankhamun collection spanning over 5,000 royal artifacts</li>
-                            <li data-i18n="tour.act_2">Marvel at the Grand Staircase featuring a colossal Ramesses II statue</li>
-                            <li data-i18n="tour.act_3">Photograph stunning replicas and original ancient Egyptian masterpieces</li>
-                            <li data-i18n="tour.act_4">Join an expert Egyptologist for a guided highlights tour</li>
-                            <li data-i18n="tour.act_5">Visit the Children's Museum &amp; Interactive Discovery Zones</li>
-                            <li data-i18n="tour.act_6">Dine at the museum's panoramic café overlooking the Giza Pyramids</li>
-                        </ul>
-                    </section>
+            <!-- Features -->
 
-                    <!-- Safety -->
-                    <section id="safety">
-                        <h2 class="detail-section-title" data-i18n="tour.safety_title">Safety</h2>
-                        <p style="font-weight:600; margin-bottom:12px;" data-i18n="tour.safety_lead">Health &amp; Safety Measures:</p>
-                        <ul class="detail-list">
-                            <li data-i18n="tour.safe_1">All visitors must pass through security screening upon entry</li>
-                            <li data-i18n="tour.safe_2">Photography allowed in most public halls — flash restricted near artifacts</li>
-                            <li data-i18n="tour.safe_3">Professional licensed Egyptologist guides available on request</li>
-                            <li data-i18n="tour.safe_4">First-aid station and medical team on site at all times</li>
-                            <li data-i18n="tour.safe_5">Emergency exit routes clearly marked throughout all galleries</li>
-                            <li data-i18n="tour.safe_6">Fully air-conditioned galleries for visitor comfort year-round</li>
-                        </ul>
-                    </section>
+            <section id="Features">
+              <h2 class="detail-section-title">Features</h2>
 
+              <div class="detail-badges" style="color: black"></div>
+              <span class="detail-badge" style="color: black"
+                ><i
+                  class="fa-solid fa-clock"
+                  style="color: rgb(191, 161, 95)"
+                ></i>
+                Full Day Tour</span
+              >
 
-<!-- Features -->
+              <br />
+              <span class="detail-badge" style="color: black"
+                ><i
+                  class="fa-solid fa-language"
+                  style="color: rgb(191, 161, 95)"
+                ></i>
+                English Guide</span
+              >
+              <br />
+              <span class="detail-badge" style="color: black"
+                ><i
+                  class="fa-solid fa-shield-halved"
+                  style="color: rgb(191, 161, 95)"
+                ></i>
+                Free Cancellation</span
+              >
+              <br />
+              <span class="detail-badge" style="color: black"
+                ><i
+                  class="fa-solid fa-ticket"
+                  style="color: rgb(191, 161, 95)"
+                ></i>
+                Skip the Line</span
+              >
+            </section>
 
+            <!-- Language & Duration -->
+            <section id="info">
+              <h2 class="detail-section-title" data-i18n="tour.info_title">
+                Tour Information
+              </h2>
+              <div class="detail-table-wrap">
+                <table class="detail-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="tour.th_detail">Detail</th>
+                      <th data-i18n="tour.th_information">Information</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-language"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_lang_k">Language</span>
+                      </td>
+                      <td data-i18n="tour.row_lang_v">
+                        English, Arabic, French, Spanish, German
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-clock"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_dur_k">Duration</span>
+                      </td>
+                      <td data-i18n="tour.row_dur_v">
+                        5 – 8 hours (self-paced)
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-calendar"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_days_k">Open Days</span>
+                      </td>
+                      <td data-i18n="tour.row_days_v">
+                        Daily (except certain national holidays)
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-sun"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_hours_k">Opening Hours</span>
+                      </td>
+                      <td data-i18n="tour.row_hours_v">9:00 AM – 9:00 PM</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-bus"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_transfer_k">Transfer</span>
+                      </td>
+                      <td data-i18n="tour.row_transfer_v">
+                        Hotel pickup available (Cairo area)
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <i
+                          class="fa-solid fa-child"
+                          style="color: var(--gold); margin-right: 8px"
+                        ></i
+                        ><span data-i18n="tour.row_age_k">Min. Age</span>
+                      </td>
+                      <td data-i18n="tour.row_age_v">
+                        All ages welcome · Children under 6 free
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
 
+            <!-- Map -->
+            <section id="location">
+              <h2 class="detail-section-title" data-i18n="tour.location_title">
+                Location
+              </h2>
+              <p>King Mohamed Bin Salman Road, El Remaya Square, Giza, Egypt</p>
+              <iframe
+                class="detail-map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.6673870893424!2d31.1120!3d30.0127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14585a2e48e45059%3A0x30e741cb1e63abeb!2sGrand%20Egyptian%20Museum!5e0!3m2!1sen!2seg!4v1709000000000"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Grand Egyptian Museum Location"
+              >
+              </iframe>
+            </section>
+          </div>
 
-    <section id="Features">
-    <h2 class="detail-section-title">Features</h2>
+          <!-- Right: Booking Widget -->
+          <aside>
+            <div class="booking-widget" id="bookingWidget">
+              <div class="booking-price" data-i18n="tour.book_from">From</div>
+              <div class="booking-price-value">
+                $78.90 <span data-i18n="tour.per_person">/ person</span>
+              </div>
 
-<div class="detail-badges" style="color: black;"></div>
-                    <span class="detail-badge " style="color:black;"><i class="fa-solid fa-clock" style="color: rgb(191, 161, 95);"></i> Full Day Tour</span>
-                
-                    <br>
-                    <span class="detail-badge" style="color: black;"><i class="fa-solid fa-language"style="color: rgb(191, 161, 95);"></i> English Guide</span>
-                    <br>
-                    <span class="detail-badge" style="color: black;"><i class="fa-solid fa-shield-halved"style="color: rgb(191, 161, 95);"></i> Free Cancellation</span>
-                    <br>
-                    <span class="detail-badge" style="color: black;"><i class="fa-solid fa-ticket"style="color: rgb(191, 161, 95);"></i> Skip the Line</span>
-        
-                    </section>
+              <div class="booking-field">
+                <label for="bookDate" data-i18n="tour.field_date">Date</label>
+                <input
+                  type="date"
+                  id="bookDate"
+                  data-i18n-aria-label="tour.aria_visit_date"
+                  aria-label="Select visit date"
+                />
+              </div>
+              <div class="booking-field">
+                <label for="bookAdults" data-i18n="tour.field_adults"
+                  >Adults</label
+                >
+                <select
+                  id="bookAdults"
+                  data-i18n-aria-label="tour.aria_adults"
+                  aria-label="Number of adults"
+                >
+                  <option value="1" data-i18n="tour.adult_1">1 Adult</option>
+                  <option value="2" selected data-i18n="tour.adult_2">
+                    2 Adults
+                  </option>
+                  <option value="3" data-i18n="tour.adult_3">3 Adults</option>
+                  <option value="4" data-i18n="tour.adult_4">4 Adults</option>
+                  <option value="5" data-i18n="tour.adult_5">5 Adults</option>
+                </select>
+              </div>
+              <div class="booking-field">
+                <label for="bookChildren" data-i18n="tour.field_children"
+                  >Children</label
+                >
+                <select
+                  id="bookChildren"
+                  data-i18n-aria-label="tour.aria_children"
+                  aria-label="Number of children"
+                >
+                  <option value="0" selected data-i18n="tour.child_0">
+                    0 Children
+                  </option>
+                  <option value="1" data-i18n="tour.child_1">1 Child</option>
+                  <option value="2" data-i18n="tour.child_2">2 Children</option>
+                  <option value="3" data-i18n="tour.child_3">3 Children</option>
+                </select>
+              </div>
 
-
-
-                    <!-- Language & Duration -->
-                    <section id="info">
-                        <h2 class="detail-section-title" data-i18n="tour.info_title">Tour Information</h2>
-                        <div class="detail-table-wrap">
-                        <table class="detail-table">
-                            <thead>
-                                <tr>
-                                    <th data-i18n="tour.th_detail">Detail</th>
-                                    <th data-i18n="tour.th_information">Information</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td><i class="fa-solid fa-language"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_lang_k">Language</span></td>
-                                    <td data-i18n="tour.row_lang_v">English, Arabic, French, Spanish, German</td>
-                                </tr>
-                                <tr>
-                                    <td><i class="fa-solid fa-clock"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_dur_k">Duration</span></td>
-                                    <td data-i18n="tour.row_dur_v">5 – 8 hours (self-paced)</td>
-                                </tr>
-                                <tr>
-                                    <td><i class="fa-solid fa-calendar"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_days_k">Open Days</span></td>
-                                    <td data-i18n="tour.row_days_v">Daily (except certain national holidays)</td>
-                                </tr>
-                                <tr>
-                                    <td><i class="fa-solid fa-sun"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_hours_k">Opening Hours</span></td>
-                                    <td data-i18n="tour.row_hours_v">9:00 AM – 9:00 PM</td>
-                                </tr>
-                                <tr>
-                                    <td><i class="fa-solid fa-bus"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_transfer_k">Transfer</span></td>
-                                    <td data-i18n="tour.row_transfer_v">Hotel pickup available (Cairo area)</td>
-                                </tr>
-                                <tr>
-                                    <td><i class="fa-solid fa-child"
-                                            style="color:var(--gold);margin-right:8px;"></i><span data-i18n="tour.row_age_k">Min. Age</span></td>
-                                    <td data-i18n="tour.row_age_v">All ages welcome · Children under 6 free</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                        </div>
-                    </section>
-
-                    <!-- Map -->
-                    <section id="location">
-                        <h2 class="detail-section-title" data-i18n="tour.location_title">Location</h2>
-                        <p>King Mohamed Bin Salman Road, El Remaya Square, Giza, Egypt</p>
-                        <iframe class="detail-map"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.6673870893424!2d31.1120!3d30.0127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14585a2e48e45059%3A0x30e741cb1e63abeb!2sGrand%20Egyptian%20Museum!5e0!3m2!1sen!2seg!4v1709000000000"
-                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                            title="Grand Egyptian Museum Location">
-                        </iframe>
-                    </section>
-
+              <div
+                style="
+                  background: var(--gray-light);
+                  border-radius: 10px;
+                  padding: 14px 16px;
+                  margin-bottom: 16px;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    font-size: 0.875rem;
+                    color: var(--gray);
+                    margin-bottom: 8px;
+                  "
+                >
+                  <span data-i18n="tour.price_sample">$78.90 × 2 adults</span>
+                  <span>$157.80</span>
                 </div>
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    font-size: 0.875rem;
+                    color: var(--gray);
+                    margin-bottom: 10px;
+                  "
+                >
+                  <span data-i18n="tour.service_fee">Service fee</span>
+                  <span>$9.50</span>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    font-size: 1rem;
+                    font-weight: 700;
+                    color: var(--dark);
+                    border-top: 1px solid #ddd;
+                    padding-top: 10px;
+                  "
+                >
+                  <span data-i18n="tour.total">Total</span>
+                  <span>$167.30</span>
+                </div>
+              </div>
 
-                <!-- Right: Booking Widget -->
-                <aside>
-                    <div class="booking-widget" id="bookingWidget">
-                        <div class="booking-price" data-i18n="tour.book_from">From</div>
-                        <div class="booking-price-value">$78.90 <span data-i18n="tour.per_person">/ person</span></div>
+              <a
+                href="payment.html?place=Grand+Egyptian+Museum"
+                class="booking-btn"
+                id="bookNowBtn"
+                style="
+                  display: block;
+                  text-align: center;
+                  text-decoration: none;
+                "
+              >
+                <i class="fa-solid fa-ticket" style="margin-right: 8px"></i
+                ><span data-i18n="tour.book_now">Book Now</span>
+              </a>
 
-                        <div class="booking-field">
-                            <label for="bookDate" data-i18n="tour.field_date">Date</label>
-                            <input type="date" id="bookDate" data-i18n-aria-label="tour.aria_visit_date" aria-label="Select visit date" />
-                        </div>
-                        <div class="booking-field">
-                            <label for="bookAdults" data-i18n="tour.field_adults">Adults</label>
-                            <select id="bookAdults" data-i18n-aria-label="tour.aria_adults" aria-label="Number of adults">
-                                <option value="1" data-i18n="tour.adult_1">1 Adult</option>
-                                <option value="2" selected data-i18n="tour.adult_2">2 Adults</option>
-                                <option value="3" data-i18n="tour.adult_3">3 Adults</option>
-                                <option value="4" data-i18n="tour.adult_4">4 Adults</option>
-                                <option value="5" data-i18n="tour.adult_5">5 Adults</option>
-                            </select>
-                        </div>
-                        <div class="booking-field">
-                            <label for="bookChildren" data-i18n="tour.field_children">Children</label>
-                            <select id="bookChildren" data-i18n-aria-label="tour.aria_children" aria-label="Number of children">
-                                <option value="0" selected data-i18n="tour.child_0">0 Children</option>
-                                <option value="1" data-i18n="tour.child_1">1 Child</option>
-                                <option value="2" data-i18n="tour.child_2">2 Children</option>
-                                <option value="3" data-i18n="tour.child_3">3 Children</option>
-                            </select>
-                        </div>
-
-                        <div
-                            style="background:var(--gray-light); border-radius:10px; padding:14px 16px; margin-bottom:16px;">
-                            <div
-                                style="display:flex; justify-content:space-between; font-size:0.875rem; color:var(--gray); margin-bottom:8px;">
-                                <span data-i18n="tour.price_sample">$78.90 × 2 adults</span>
-                                <span>$157.80</span>
-                            </div>
-                            <div
-                                style="display:flex; justify-content:space-between; font-size:0.875rem; color:var(--gray); margin-bottom:10px;">
-                                <span data-i18n="tour.service_fee">Service fee</span>
-                                <span>$9.50</span>
-                            </div>
-                            <div
-                                style="display:flex; justify-content:space-between; font-size:1rem; font-weight:700; color:var(--dark); border-top:1px solid #ddd; padding-top:10px;">
-                                <span data-i18n="tour.total">Total</span>
-                                <span>$167.30</span>
-                            </div>
-                        </div>
-
-                        <a href="payment.html?place=Grand+Egyptian+Museum" class="booking-btn" id="bookNowBtn"
-                            style="display:block;text-align:center;text-decoration:none;">
-                            <i class="fa-solid fa-ticket" style="margin-right:8px;"></i><span data-i18n="tour.book_now">Book Now</span>
-                        </a>
-
-                        <div class="booking-perks">
-                            <div class="booking-perk">
-                                <span class="booking-perk-icon"><i class="fa-solid fa-circle-check"></i></span>
-                                <span data-i18n="tour.perk_check">Check Availability</span>
-                            </div>
-                            <div class="booking-perk">
-                                <span class="booking-perk-icon"><i class="fa-solid fa-circle-check"></i></span>
-                                <span data-i18n="tour.perk_cancel">Free Cancellation up to 24h</span>
-                            </div>
-                            <div class="booking-perk">
-                                <span class="booking-perk-icon"><i class="fa-solid fa-circle-check"></i></span>
-                                <span style="font-weight:600; color:var(--green);">
-                                    <i class="fa-solid fa-tag" style="margin-right:4px;"></i>
-                                    <span data-i18n="tour.perk_promo">Enter Promo Code</span>
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-                </aside>
-
+              <div class="booking-perks">
+                <div class="booking-perk">
+                  <span class="booking-perk-icon"
+                    ><i class="fa-solid fa-circle-check"></i
+                  ></span>
+                  <span data-i18n="tour.perk_check">Check Availability</span>
+                </div>
+                <div class="booking-perk">
+                  <span class="booking-perk-icon"
+                    ><i class="fa-solid fa-circle-check"></i
+                  ></span>
+                  <span data-i18n="tour.perk_cancel"
+                    >Free Cancellation up to 24h</span
+                  >
+                </div>
+                <div class="booking-perk">
+                  <span class="booking-perk-icon"
+                    ><i class="fa-solid fa-circle-check"></i
+                  ></span>
+                  <span style="font-weight: 600; color: var(--green)">
+                    <i class="fa-solid fa-tag" style="margin-right: 4px"></i>
+                    <span data-i18n="tour.perk_promo">Enter Promo Code</span>
+                  </span>
+                </div>
+              </div>
             </div>
+          </aside>
         </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ GALLERY ═══════════════════ -->
     <section class="gallery-section">
-        <div class="container">
-            <div class="gallery-header">
-                <div>
-                    <div class="badge badge-gold" style="margin-bottom:10px;" data-i18n="tour.gallery_badge">Visual Tour</div>
-                    <h2 class="section-title" style="margin-bottom:4px;" data-i18n="tour.gallery_title">From The Gallery</h2>
-                    <p class="section-subtitle" style="margin-bottom:0;" data-i18n="tour.gallery_sub">A glimpse of the wonders that await you inside
-                        the museum</p>
-                </div>
-                <button class="btn btn-dark" id="viewAllPhotos">
-                    <i class="fa-solid fa-images"></i> <span data-i18n="tour.gallery_btn">View All Photos</span>
-                </button>
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <div
+              class="badge badge-gold"
+              style="margin-bottom: 10px"
+              data-i18n="tour.gallery_badge"
+            >
+              Visual Tour
             </div>
-            <div class="gallery-grid">
-                <div class="gallery-item animate-in">
-                    <img src="images/grand_museum.png" data-i18n-alt="tour.gal_alt_1" alt="Museum Gallery 1" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-                <div class="gallery-item animate-in">
-                    <img src="images/luxor_temple.png" data-i18n-alt="tour.gal_alt_2" alt="Museum Gallery 2" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-                <div class="gallery-item animate-in">
-                    <img src="images/cairo_city.png" data-i18n-alt="tour.gal_alt_3" alt="Museum Gallery 3" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-                <div class="gallery-item animate-in">
-                    <img src="images/hero_home.png" data-i18n-alt="tour.gal_alt_4" alt="Museum Gallery 4" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-                <div class="gallery-item animate-in">
-                    <img src="images/aswan_nile.png" data-i18n-alt="tour.gal_alt_5" alt="Museum Gallery 5" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-                <div class="gallery-item animate-in">
-                    <img src="images/sharm_beach.png" data-i18n-alt="tour.gal_alt_6" alt="Museum Gallery 6" loading="lazy" />
-                    <div class="gallery-item-overlay"><span>🔍</span></div>
-                </div>
-            </div>
+            <h2
+              class="section-title"
+              style="margin-bottom: 4px"
+              data-i18n="tour.gallery_title"
+            >
+              From The Gallery
+            </h2>
+            <p
+              class="section-subtitle"
+              style="margin-bottom: 0"
+              data-i18n="tour.gallery_sub"
+            >
+              A glimpse of the wonders that await you inside the museum
+            </p>
+          </div>
+          <button class="btn btn-dark" id="viewAllPhotos">
+            <i class="fa-solid fa-images"></i>
+            <span data-i18n="tour.gallery_btn">View All Photos</span>
+          </button>
         </div>
+        <div class="gallery-grid">
+          <div class="gallery-item animate-in">
+            <img
+              src="images/grand_museum.png"
+              data-i18n-alt="tour.gal_alt_1"
+              alt="Museum Gallery 1"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+          <div class="gallery-item animate-in">
+            <img
+              src="images/luxor_temple.png"
+              data-i18n-alt="tour.gal_alt_2"
+              alt="Museum Gallery 2"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+          <div class="gallery-item animate-in">
+            <img
+              src="images/cairo_city.png"
+              data-i18n-alt="tour.gal_alt_3"
+              alt="Museum Gallery 3"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+          <div class="gallery-item animate-in">
+            <img
+              src="images/hero_home.png"
+              data-i18n-alt="tour.gal_alt_4"
+              alt="Museum Gallery 4"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+          <div class="gallery-item animate-in">
+            <img
+              src="images/aswan_nile.png"
+              data-i18n-alt="tour.gal_alt_5"
+              alt="Museum Gallery 5"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+          <div class="gallery-item animate-in">
+            <img
+              src="images/sharm_beach.png"
+              data-i18n-alt="tour.gal_alt_6"
+              alt="Museum Gallery 6"
+              loading="lazy"
+            />
+            <div class="gallery-item-overlay"><span>🔍</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ REVIEWS ═══════════════════ -->
     <section class="reviews-section">
-        <div class="container">
-            <div class="badge badge-gold" style="margin-bottom:14px;" data-i18n="tour.rev_badge">Guest Feedback</div>
-            <h2 class="section-title" data-i18n="tour.rev_title">Customer Reviews</h2>
-
-            <div class="reviews-layout">
-                <!-- Aggregate Score -->
-                <div class="review-score">
-                    <div class="review-number">4.30</div>
-                    <div class="stars" style="font-size:1.4rem;">★★★★☆</div>
-                    <div class="review-total" data-i18n="tour.rev_total_lbl">3,714 Reviews</div>
-                </div>
-
-                <!-- Rating Bars -->
-                <div class="review-bars">
-                    <div class="review-bar-item">
-                        <div class="review-bar-label" data-i18n="tour.rev_bar_comm">Communication</div>
-                        <div class="review-bar-track">
-                            <div class="review-bar-fill" data-width="88%"></div>
-                        </div>
-                        <div class="review-bar-val">4.4</div>
-                    </div>
-                    <div class="review-bar-item">
-                        <div class="review-bar-label" data-i18n="tour.rev_bar_service">Service Quality</div>
-                        <div class="review-bar-track">
-                            <div class="review-bar-fill" data-width="82%"></div>
-                        </div>
-                        <div class="review-bar-val">4.1</div>
-                    </div>
-                    <div class="review-bar-item">
-                        <div class="review-bar-label" data-i18n="tour.rev_bar_safety">Safety</div>
-                        <div class="review-bar-track">
-                            <div class="review-bar-fill" data-width="90%"></div>
-                        </div>
-                        <div class="review-bar-val">4.5</div>
-                    </div>
-                    <div class="review-bar-item">
-                        <div class="review-bar-label" data-i18n="tour.rev_bar_location">Location</div>
-                        <div class="review-bar-track">
-                            <div class="review-bar-fill" data-width="86%"></div>
-                        </div>
-                        <div class="review-bar-val">4.3</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sample Reviews -->
-            <div
-                style="margin-top:40px; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px;">
-                <div style="background:var(--gray-light); border-radius:14px; padding:22px;">
-                    <div class="stars" style="margin-bottom:10px;">★★★★★</div>
-                    <p style="font-size:0.875rem; color:var(--text-body); line-height:1.7; margin-bottom:14px;" data-i18n="tour.rev_quote_1">
-                        "Absolutely breathtaking experience. The Tutankhamun collection alone is worth the trip. Our
-                        guide was knowledgeable and passionate."</p>
-                    <div style="display:flex; align-items:center; gap:12px;">
-                        <div
-                            style="width:38px;height:38px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:0.9rem;">
-                            S</div>
-                        <div>
-                            <div style="font-weight:600;font-size:0.875rem;">Sarah M.</div>
-                            <div style="font-size:0.78rem;color:var(--gray);" data-i18n="tour.rev_meta_sarah">United Kingdom · Feb 2026</div>
-                        </div>
-                    </div>
-                </div>
-                <div style="background:var(--gray-light); border-radius:14px; padding:22px;">
-                    <div class="stars" style="margin-bottom:10px;">★★★★☆</div>
-                    <p style="font-size:0.875rem; color:var(--text-body); line-height:1.7; margin-bottom:14px;" data-i18n="tour.rev_quote_2">
-                        "Incredible museum — the scale is hard to believe. Give yourself a full day at least. Booking in
-                        advance made everything smooth."</p>
-                    <div style="display:flex; align-items:center; gap:12px;">
-                        <div
-                            style="width:38px;height:38px;border-radius:50%;background:var(--dark);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:0.9rem;">
-                            A</div>
-                        <div>
-                            <div style="font-weight:600;font-size:0.875rem;">Ahmed K.</div>
-                            <div style="font-size:0.78rem;color:var(--gray);" data-i18n="tour.rev_meta_ahmed">United Arab Emirates · Jan 2026</div>
-                        </div>
-                    </div>
-                </div>
-                <div style="background:var(--gray-light); border-radius:14px; padding:22px;">
-                    <div class="stars" style="margin-bottom:10px;">★★★★★</div>
-                    <p style="font-size:0.875rem; color:var(--text-body); line-height:1.7; margin-bottom:14px;" data-i18n="tour.rev_quote_3">"A dream
-                        come true for history lovers! Thank you EGYPTia for arranging the skip-the-line access — it
-                        saved us hours."</p>
-                    <div style="display:flex; align-items:center; gap:12px;">
-                        <div
-                            style="width:38px;height:38px;border-radius:50%;background:var(--gold-dark);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:0.9rem;">
-                            L</div>
-                        <div>
-                            <div style="font-weight:600;font-size:0.875rem;">Laura P.</div>
-                            <div style="font-size:0.78rem;color:var(--gray);" data-i18n="tour.rev_meta_laura">United States · Mar 2026</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div
+          class="badge badge-gold"
+          style="margin-bottom: 14px"
+          data-i18n="tour.rev_badge"
+        >
+          Guest Feedback
         </div>
+        <h2 class="section-title" data-i18n="tour.rev_title">
+          Customer Reviews
+        </h2>
+
+        <div class="reviews-layout">
+          <!-- Aggregate Score -->
+          <div class="review-score">
+            <div class="review-number">4.30</div>
+            <div class="stars" style="font-size: 1.4rem">★★★★☆</div>
+            <div class="review-total" data-i18n="tour.rev_total_lbl">
+              3,714 Reviews
+            </div>
+          </div>
+
+          <!-- Rating Bars -->
+          <div class="review-bars">
+            <div class="review-bar-item">
+              <div class="review-bar-label" data-i18n="tour.rev_bar_comm">
+                Communication
+              </div>
+              <div class="review-bar-track">
+                <div class="review-bar-fill" data-width="88%"></div>
+              </div>
+              <div class="review-bar-val">4.4</div>
+            </div>
+            <div class="review-bar-item">
+              <div class="review-bar-label" data-i18n="tour.rev_bar_service">
+                Service Quality
+              </div>
+              <div class="review-bar-track">
+                <div class="review-bar-fill" data-width="82%"></div>
+              </div>
+              <div class="review-bar-val">4.1</div>
+            </div>
+            <div class="review-bar-item">
+              <div class="review-bar-label" data-i18n="tour.rev_bar_safety">
+                Safety
+              </div>
+              <div class="review-bar-track">
+                <div class="review-bar-fill" data-width="90%"></div>
+              </div>
+              <div class="review-bar-val">4.5</div>
+            </div>
+            <div class="review-bar-item">
+              <div class="review-bar-label" data-i18n="tour.rev_bar_location">
+                Location
+              </div>
+              <div class="review-bar-track">
+                <div class="review-bar-fill" data-width="86%"></div>
+              </div>
+              <div class="review-bar-val">4.3</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample Reviews -->
+        <div
+          style="
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+          "
+        >
+          <div
+            style="
+              background: var(--gray-light);
+              border-radius: 14px;
+              padding: 22px;
+            "
+          >
+            <div class="stars" style="margin-bottom: 10px">★★★★★</div>
+            <p
+              style="
+                font-size: 0.875rem;
+                color: var(--text-body);
+                line-height: 1.7;
+                margin-bottom: 14px;
+              "
+              data-i18n="tour.rev_quote_1"
+            >
+              "Absolutely breathtaking experience. The Tutankhamun collection
+              alone is worth the trip. Our guide was knowledgeable and
+              passionate."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px">
+              <div
+                style="
+                  width: 38px;
+                  height: 38px;
+                  border-radius: 50%;
+                  background: var(--gold);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-weight: 700;
+                  font-size: 0.9rem;
+                "
+              >
+                S
+              </div>
+              <div>
+                <div style="font-weight: 600; font-size: 0.875rem">
+                  Sarah M.
+                </div>
+                <div
+                  style="font-size: 0.78rem; color: var(--gray)"
+                  data-i18n="tour.rev_meta_sarah"
+                >
+                  United Kingdom · Feb 2026
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            style="
+              background: var(--gray-light);
+              border-radius: 14px;
+              padding: 22px;
+            "
+          >
+            <div class="stars" style="margin-bottom: 10px">★★★★☆</div>
+            <p
+              style="
+                font-size: 0.875rem;
+                color: var(--text-body);
+                line-height: 1.7;
+                margin-bottom: 14px;
+              "
+              data-i18n="tour.rev_quote_2"
+            >
+              "Incredible museum — the scale is hard to believe. Give yourself a
+              full day at least. Booking in advance made everything smooth."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px">
+              <div
+                style="
+                  width: 38px;
+                  height: 38px;
+                  border-radius: 50%;
+                  background: var(--dark);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-weight: 700;
+                  font-size: 0.9rem;
+                "
+              >
+                A
+              </div>
+              <div>
+                <div style="font-weight: 600; font-size: 0.875rem">
+                  Ahmed K.
+                </div>
+                <div
+                  style="font-size: 0.78rem; color: var(--gray)"
+                  data-i18n="tour.rev_meta_ahmed"
+                >
+                  United Arab Emirates · Jan 2026
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            style="
+              background: var(--gray-light);
+              border-radius: 14px;
+              padding: 22px;
+            "
+          >
+            <div class="stars" style="margin-bottom: 10px">★★★★★</div>
+            <p
+              style="
+                font-size: 0.875rem;
+                color: var(--text-body);
+                line-height: 1.7;
+                margin-bottom: 14px;
+              "
+              data-i18n="tour.rev_quote_3"
+            >
+              "A dream come true for history lovers! Thank you EGYPTia for
+              arranging the skip-the-line access — it saved us hours."
+            </p>
+            <div style="display: flex; align-items: center; gap: 12px">
+              <div
+                style="
+                  width: 38px;
+                  height: 38px;
+                  border-radius: 50%;
+                  background: var(--gold-dark);
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: white;
+                  font-weight: 700;
+                  font-size: 0.9rem;
+                "
+              >
+                L
+              </div>
+              <div>
+                <div style="font-weight: 600; font-size: 0.875rem">
+                  Laura P.
+                </div>
+                <div
+                  style="font-size: 0.78rem; color: var(--gray)"
+                  data-i18n="tour.rev_meta_laura"
+                >
+                  United States · Mar 2026
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════ FOOTER ═════════════════════ -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <div class="footer-logo">
-                        <div class="nav-logo-icon">🏛️</div>
-                        <div>
-                            <div class="footer-brand" data-i18n="index.footer_brand">EGYPTia</div>
-                            <div class="footer-tagline" data-i18n="index.footer_tagline">Discover Egypt</div>
-                        </div>
-                    </div>
-                    <p class="footer-desc" data-i18n="dest.footer_desc">Your premier gateway to the wonders of ancient Egypt. We craft unforgettable
-                        journeys through history, culture, and adventure.</p>
-                    <div class="footer-socials">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                    </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">
+              <div class="nav-logo-icon">🏛️</div>
+              <div>
+                <div class="footer-brand" data-i18n="index.footer_brand">
+                  EGYPTia
                 </div>
-                <div>
-                    <div class="footer-heading" data-i18n="footer.contact">Contact Us</div>
-                    <ul class="footer-links">
-                        <li class="footer-contact-item"><span><i
-                                    class="fa-solid fa-envelope"></i></span><span>hello@egyptia.com</span></li>
-                        <li class="footer-contact-item"><span><i class="fa-solid fa-phone"></i></span><span>+20 100 123
-                                4567</span></li>
-                        <li class="footer-contact-item"><span><i
-                                    class="fa-solid fa-location-dot"></i></span><span>Cairo, Egypt</span></li>
-                    </ul>
+                <div class="footer-tagline" data-i18n="index.footer_tagline">
+                  Discover Egypt
                 </div>
-                <div>
-                    <div class="footer-heading" data-i18n="footer.quick">Quick Links</div>
-                    <ul class="footer-links">
-                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-                        <li><a href="destinations.html" data-i18n="nav.destinations">Destinations</a></li>
-                        <li><a href="tour-detail.html" data-i18n="index.footer_link_gem">Grand Egyptian Museum</a></li>
-                        <li><a href="indexer/AboutUs.html" data-i18n="index.footer_link_about">About Us</a></li>
-                        <li><a href="indexer/ContactUs.html" data-i18n="index.footer_link_contact">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="footer-subscribe">
-                    <div class="footer-heading" data-i18n="footer.subscribe">Subscribe</div>
-                    <p data-i18n="footer.subscribe_desc">Get the latest travel tips and exclusive offers delivered to your inbox.</p>
-                    <div class="footer-subscribe-form">
-                        <input type="email" data-i18n-placeholder="footer.email_ph" placeholder="Your email address" aria-label="Email for newsletter" />
-                        <button type="button"><i class="fa-solid fa-paper-plane"></i></button>
-                    </div>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p data-i18n="footer.rights">© 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers worldwide.</p>
+            <p class="footer-desc" data-i18n="dest.footer_desc">
+              Your premier gateway to the wonders of ancient Egypt. We craft
+              unforgettable journeys through history, culture, and adventure.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
             </div>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer.contact">
+              Contact Us
+            </div>
+            <ul class="footer-links">
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-envelope"></i></span
+                ><span>hello@egyptia.com</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-phone"></i></span
+                ><span>+20 100 123 4567</span>
+              </li>
+              <li class="footer-contact-item">
+                <span><i class="fa-solid fa-location-dot"></i></span
+                ><span>Cairo, Egypt</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading" data-i18n="footer.quick">
+              Quick Links
+            </div>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+              <li>
+                <a href="destinations.html" data-i18n="nav.destinations"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a href="tour-detail.html" data-i18n="index.footer_link_gem"
+                  >Grand Egyptian Museum</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/AboutUs.html"
+                  data-i18n="index.footer_link_about"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="indexer/ContactUs.html"
+                  data-i18n="index.footer_link_contact"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-subscribe">
+            <div class="footer-heading" data-i18n="footer.subscribe">
+              Subscribe
+            </div>
+            <p data-i18n="footer.subscribe_desc">
+              Get the latest travel tips and exclusive offers delivered to your
+              inbox.
+            </p>
+            <div class="footer-subscribe-form">
+              <input
+                type="email"
+                data-i18n-placeholder="footer.email_ph"
+                placeholder="Your email address"
+                aria-label="Email for newsletter"
+              />
+              <button type="button">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
         </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer.rights">
+            © 2026 EGYPTia. All rights reserved. Made with ❤️ for Egypt lovers
+            worldwide.
+          </p>
+        </div>
+      </div>
     </footer>
 
     <script src="places-catalog.js"></script>
@@ -491,21 +961,21 @@
     <script src="tour-detail-places.js"></script>
     <script src="Landing.js"></script>
     <script>
-        (function () {
-            // Require login before starting booking flow
-            document.addEventListener("DOMContentLoaded", function () {
-                var btn = document.getElementById("bookNowBtn");
-                if (!btn) return;
-                btn.addEventListener("click", function (e) {
-                    var token = localStorage.getItem("accessToken");
-                    if (token) return;
-                    e.preventDefault();
-                    var next = btn.getAttribute("href") || "payment.html";
-                    window.location.href = "login.html?next=" + encodeURIComponent(next);
-                });
-            });
-        })();
+      (function () {
+        // Require login before starting booking flow
+        document.addEventListener("DOMContentLoaded", function () {
+          var btn = document.getElementById("bookNowBtn");
+          if (!btn) return;
+          btn.addEventListener("click", function (e) {
+            var token = localStorage.getItem("accessToken");
+            if (token) return;
+            e.preventDefault();
+            var next = btn.getAttribute("href") || "payment.html";
+            window.location.href =
+              "login.html?next=" + encodeURIComponent(next);
+          });
+        });
+      })();
     </script>
-</body>
-
+  </body>
 </html>
